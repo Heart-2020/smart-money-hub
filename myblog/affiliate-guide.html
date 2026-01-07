@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affiliate Marketing for Beginners in East Africa | SMART MONEY HUB</title>
+    <meta name="description" content="Complete guide to start affiliate marketing in Kenya, Tanzania, Uganda. Earn commissions with Jumia, Amazon, and local brands.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #2E8B57;
+            --secondary: #FF6B35;
+            --accent: #FFD166;
+            --text-dark: #2D3436;
+            --bg-light: #F9F9F9;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        .page-header {
+            background: linear-gradient(135deg, var(--primary) 0%, #1E6B47 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+        }
+        
+        .breadcrumb {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            font-size: 0.9rem;
+        }
+        
+        .breadcrumb a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+        }
+        
+        .breadcrumb a:hover {
+            color: white;
+        }
+        
+        /* Content Layout */
+        .content-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 40px;
+            margin: 40px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .content-wrapper {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Main Content */
+        .main-content {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        }
+        
+        .content-section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        /* Sidebar */
+        .sidebar {
+            position: sticky;
+            top: 120px;
+            height: fit-content;
+        }
+        
+        .sidebar-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+        
+        /* Affiliate Links */
+        .affiliate-link {
+            display: block;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-decoration: none;
+            color: var(--text-dark);
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+        
+        .affiliate-link:hover {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        
+        .affiliate-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .affiliate-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .commission-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            background: var(--secondary);
+            color: white;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        
+        /* Income Calculator */
+        .calculator {
+            background: linear-gradient(135deg, var(--primary), #1E6B47);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+        
+        .calculator input, .calculator select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .calculator button {
+            background: var(--secondary);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+        }
+        
+        /* Country Specific */
+        .country-tabs {
+            display: flex;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        
+        .country-tab {
+            padding: 8px 20px;
+            background: #f0f0f0;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+        
+        .country-tab.active {
+            background: var(--primary);
+            color: white;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 60px;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i>
+                <a href="#categories">Income Streams</a> <i class="fas fa-chevron-right"></i>
+                <span>Affiliate Marketing</span>
+            </div>
+            <h1>Affiliate Marketing for Beginners in East Africa</h1>
+            <p>Start earning commissions with zero investment. Complete 2024 guide</p>
+            
+            <div style="display: flex; gap: 20px; justify-content: center; margin-top: 30px;">
+                <div>
+                    <i class="far fa-clock"></i> 15 min read
+                </div>
+                <div>
+                    <i class="fas fa-users"></i> 15,234 successful starters
+                </div>
+                <div>
+                    <i class="fas fa-star"></i> Beginner Friendly
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="content-wrapper">
+            <!-- Main Content -->
+            <main class="main-content">
+                <!-- What is Affiliate Marketing -->
+                <section class="content-section">
+                    <h2><i class="fas fa-link"></i> What is Affiliate Marketing?</h2>
+                    <p>Affiliate marketing is earning commissions by promoting other people's products. You share a special link, and when someone buys through your link, you earn a percentage.</p>
+                    
+                    <div style="background: #f0f8ff; padding: 20px; border-radius: 10px; margin: 20px 0;">
+                        <h4>💡 Real Example in East Africa:</h4>
+                        <p><strong>Sarah from Nairobi</strong> shares Jumia product links on her WhatsApp status. When her friends buy through her links, she earns 5-10% commission. She made KES 25,000 last month doing this.</p>
+                    </div>
+                </section>
+
+                <!-- Step-by-Step Guide -->
+                <section class="content-section">
+                    <h2><i class="fas fa-list-ol"></i> 5 Steps to Start Today</h2>
+                    
+                    <div style="display: grid; gap: 20px; margin: 30px 0;">
+                        <div style="background: #f9f9f9; padding: 20px; border-radius: 10px;">
+                            <h3>Step 1: Choose Your Niche</h3>
+                            <p>What are you passionate about? Popular niches in East Africa:</p>
+                            <ul style="margin: 10px 0 10px 20px;">
+                                <li><strong>Fashion & Beauty:</strong> Skincare, clothing, accessories</li>
+                                <li><strong>Electronics:</strong> Phones, laptops, gadgets</li>
+                                <li><strong>Home & Living:</strong> Furniture, kitchenware</li>
+                                <li><strong>Education:</strong> Online courses, books</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="background: #f9f9f9; padding: 20px; border-radius: 10px;">
+                            <h3>Step 2: Join Affiliate Programs</h3>
+                            <p>Start with these East African friendly programs:</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Affiliate Programs -->
+                <section class="content-section">
+                    <h2><i class="fas fa-trophy"></i> Best Affiliate Programs for East Africa</h2>
+                    
+                    <!-- Jumia -->
+                    <a href="https://www.jumia.co.ke/affiliates/" target="_blank" class="affiliate-link" onclick="trackClick('jumia')">
+                        <div class="affiliate-header">
+                            <div class="affiliate-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div>
+                                <h3>Jumia Affiliate Program</h3>
+                                <p>Africa's largest e-commerce platform</p>
+                            </div>
+                        </div>
+                        <div class="commission-badge">5-10% Commission</div>
+                        <p style="margin: 10px 0;">Earn commissions on all Jumia products. Perfect for beginners with social media presence.</p>
+                        <div style="display: flex; gap: 15px; font-size: 0.9rem;">
+                            <span><i class="fas fa-check-circle"></i> No website needed</span>
+                            <span><i class="fas fa-check-circle"></i> Daily payments</span>
+                            <span><i class="fas fa-check-circle"></i> M-Pesa payouts</span>
+                        </div>
+                    </a>
+                    
+                    <!-- Amazon Associates -->
+                    <a href="https://affiliate-program.amazon.com/" target="_blank" class="affiliate-link" onclick="trackClick('amazon')">
+                        <div class="affiliate-header">
+                            <div class="affiliate-icon">
+                                <i class="fab fa-amazon"></i>
+                            </div>
+                            <div>
+                                <h3>Amazon Associates</h3>
+                                <p>Global products, highest commissions</p>
+                            </div>
+                        </div>
+                        <div class="commission-badge">1-10% Commission</div>
+                        <p>Promote millions of products to Kenyan audiences. Higher value items = bigger commissions.</p>
+                    </a>
+                    
+                    <!-- ClickBank -->
+                    <a href="https://www.clickbank.com/" target="_blank" class="affiliate-link" onclick="trackClick('clickbank')">
+                        <div class="affiliate-header">
+                            <div class="affiliate-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div>
+                                <h3>ClickBank</h3>
+                                <p>Digital products, high commissions</p>
+                            </div>
+                        </div>
+                        <div class="commission-badge">Up to 75% Commission</div>
+                        <p>Promote digital products like e-books and online courses. Some products offer 75% commissions!</p>
+                    </a>
+                    
+                    <!-- Local Brands -->
+                    <a href="https://www.tuskys.com/" target="_blank" class="affiliate-link" onclick="trackClick('tuskys')">
+                        <div class="affiliate-header">
+                            <div class="affiliate-icon">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <div>
+                                <h3>Local Supermarkets</h3>
+                                <p>Tuskys, Naivas, Nakumatt affiliate programs</p>
+                            </div>
+                        </div>
+                        <div class="commission-badge">3-7% Commission</div>
+                        <p>Promote grocery delivery and in-store purchases. Everyone needs groceries!</p>
+                    </a>
+                </section>
+
+                <!-- Country Specific -->
+                <section class="content-section">
+                    <h2><i class="fas fa-globe-africa"></i> Country-Specific Programs</h2>
+                    
+                    <div class="country-tabs">
+                        <div class="country-tab active" onclick="showCountry('kenya')">Kenya 🇰🇪</div>
+                        <div class="country-tab" onclick="showCountry('tanzania')">Tanzania 🇹🇿</div>
+                        <div class="country-tab" onclick="showCountry('uganda')">Uganda 🇺🇬</div>
+                        <div class="country-tab" onclick="showCountry('rwanda')">Rwanda 🇷🇼</div>
+                    </div>
+                    
+                    <div id="kenya-content">
+                        <h3>Best for Kenya:</h3>
+                        <ul>
+                            <li><strong>Pigiame Affiliate:</strong> Real estate and cars (3-5% commission)</li>
+                            <li><strong>Brilliant Earth (Jewellery):</strong> High-ticket items (8-12%)</li>
+                            <li><strong>Online Course Platforms:</strong> Udemy, Coursera affiliates</li>
+                            <li><strong>Betting Sites:</strong> SportPesa, Betika (registration commissions)</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Promotion Methods -->
+                <section class="content-section">
+                    <h2><i class="fas fa-bullhorn"></i> How to Promote (Without a Website)</h2>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 30px 0;">
+                        <div style="text-align: center; padding: 20px; border: 2px solid #f0f0f0; border-radius: 10px;">
+                            <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 15px;">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <h3>WhatsApp Status</h3>
+                            <p>Share product links with reviews</p>
+                            <div class="commission-badge" style="margin-top: 10px;">KES 500-5,000/month</div>
+                        </div>
+                        
+                        <div style="text-align: center; padding: 20px; border: 2px solid #f0f0f0; border-radius: 10px;">
+                            <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 15px;">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                            <h3>TikTok/Instagram</h3>
+                            <p>Create product review videos</p>
+                            <div class="commission-badge" style="margin-top: 10px;">KES 1,000-10,000/month</div>
+                        </div>
+                        
+                        <div style="text-align: center; padding: 20px; border: 2px solid #f0f0f0; border-radius: 10px;">
+                            <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 15px;">
+                                <i class="fas fa-blog"></i>
+                            </div>
+                            <h3>Free Blog</h3>
+                            <p>Use Blogger or WordPress.com</p>
+                            <div class="commission-badge" style="margin-top: 10px;">KES 2,000-20,000/month</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Income Calculator -->
+                <section class="content-section">
+                    <h2><i class="fas fa-calculator"></i> Potential Earnings Calculator</h2>
+                    
+                    <div class="calculator">
+                        <h3 style="color: white; margin-bottom: 20px;">Estimate Your Monthly Earnings</h3>
+                        
+                        <label style="display: block; margin-bottom: 5px;">Platform:</label>
+                        <select id="platformSelect">
+                            <option value="jumia">Jumia (5%)</option>
+                            <option value="amazon">Amazon (3-8%)</option>
+                            <option value="clickbank">ClickBank (20-75%)</option>
+                            <option value="local">Local Brands (3-7%)</option>
+                        </select>
+                        
+                        <label style="display: block; margin-bottom: 5px; margin-top: 15px;">Monthly Traffic/Sales:</label>
+                        <select id="trafficSelect">
+                            <option value="low">50 clicks / 2 sales</option>
+                            <option value="medium">200 clicks / 10 sales</option>
+                            <option value="high">1000 clicks / 50 sales</option>
+                        </select>
+                        
+                        <label style="display: block; margin-bottom: 5px; margin-top: 15px;">Average Product Price ($):</label>
+                        <input type="number" id="priceInput" value="50" min="10" max="1000">
+                        
+                        <button onclick="calculateEarnings()">Calculate Earnings</button>
+                        
+                        <div id="result" style="margin-top: 20px; font-size: 1.5rem; font-weight: bold; text-align: center;"></div>
+                    </div>
+                </section>
+
+                <!-- Action Plan -->
+                <section class="content-section">
+                    <h2><i class="fas fa-rocket"></i> 7-Day Action Plan</h2>
+                    
+                    <div style="background: linear-gradient(135deg, #f8f9fa, #e9ecef); padding: 25px; border-radius: 10px;">
+                        <h4>Start Making Money This Week:</h4>
+                        <ul style="margin: 15px 0 15px 20px;">
+                            <li><strong>Day 1:</strong> Sign up for Jumia Affiliates (Free)</li>
+                            <li><strong>Day 2:</strong> Choose 5 products to promote</li>
+                            <li><strong>Day 3:</strong> Create WhatsApp status with links</li>
+                            <li><strong>Day 4:</strong> Share on 2 social media platforms</li>
+                            <li><strong>Day 5:</strong> Track clicks in affiliate dashboard</li>
+                            <li><strong>Day 6:</strong> Optimize based on performance</li>
+                            <li><strong>Day 7:</strong> Scale to more products/platforms</li>
+                        </ul>
+                        <p style="font-style: italic; color: var(--primary);">Expected earnings in first month: $50-500</p>
+                    </div>
+                </section>
+
+                <a href="index.html" class="back-button">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+            </main>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- Quick Start -->
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-bolt"></i> Quick Start Guide</h3>
+                    <ol style="margin: 15px 0 15px 20px;">
+                        <li>Sign up for Jumia affiliates</li>
+                        <li>Pick 3 trending products</li>
+                        <li>Share on WhatsApp</li>
+                        <li>Track your earnings</li>
+                    </ol>
+                    <a href="https://www.jumia.co.ke/affiliates/" target="_blank" class="affiliate-link" style="padding: 15px; margin: 10px 0;">
+                        Start Now <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <!-- Tools -->
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-tools"></i> Free Tools</h3>
+                    <ul style="margin: 15px 0;">
+                        <li><a href="#" style="color: var(--primary);">Link Shortener</a> - Track clicks</li>
+                        <li><a href="#" style="color: var(--primary);">Earnings Calculator</a></li>
+                        <li><a href="#" style="color: var(--primary);">Product Research Tool</a></li>
+                    </ul>
+                </div>
+
+                <!-- Success Story -->
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-user-check"></i> Success Story</h3>
+                    <p><strong>David, 22 - University of Nairobi</strong></p>
+                    <p>"Started with Jumia links on WhatsApp. First month: KES 8,500. Now earning KES 45,000/month promoting electronics."</p>
+                </div>
+
+                <!-- Related Guides -->
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-book"></i> Related Guides</h3>
+                    <ul style="margin: 15px 0;">
+                        <li><a href="side-hustles.html" style="color: var(--primary);">Side Hustles That Pay Weekly</a></li>
+                        <li><a href="digital-skills.html" style="color: var(--primary);">Digital Skills to Learn</a></li>
+                        <li><a href="dropshipping-africa.html" style="color: var(--primary);">Dropshipping Guide</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 SMART MONEY HUB. Helping East African youth make money online.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">
+                <a href="index.html" style="color: rgba(255,255,255,0.7);">Back to Home</a> | 
+                <a href="contact.html" style="color: rgba(255,255,255,0.7);">Contact Us</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        function trackClick(platform) {
+            alert(`Opening ${platform} affiliate program. Remember to sign up to start earning!`);
+            console.log(`Affiliate click: ${platform}`);
+        }
+        
+        function showCountry(country) {
+            const tabs = document.querySelectorAll('.country-tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // In full version, load country-specific content
+            alert(`Loading ${country} specific affiliate programs...`);
+        }
+        
+        function calculateEarnings() {
+            const platform = document.getElementById('platformSelect').value;
+            const traffic = document.getElementById('trafficSelect').value;
+            const price = parseFloat(document.getElementById('priceInput').value);
+            
+            const commissionRates = {
+                'jumia': 0.05,
+                'amazon': 0.05,
+                'clickbank': 0.50,
+                'local': 0.05
+            };
+            
+            const salesMultiplier = {
+                'low': 2,
+                'medium': 10,
+                'high': 50
+            };
+            
+            const sales = salesMultiplier[traffic];
+            const commission = commissionRates[platform];
+            const earnings = sales * price * commission;
+            
+            document.getElementById('result').innerHTML = 
+                `Estimated Monthly Earnings: <br><span style="color: var(--accent);">$${earnings.toFixed(2)}</span>`;
+        }
+        
+        // Initialize calculator
+        document.addEventListener('DOMContentLoaded', function() {
+            calculateEarnings();
+        });
+    </script>
+</body>
+</html>

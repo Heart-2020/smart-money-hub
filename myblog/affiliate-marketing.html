@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affiliate Marketing for Beginners in East Africa | Smart Money Hub</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Complete guide to start affiliate marketing in Kenya, Tanzania, Uganda. Earn commissions with Jumia, Amazon, and tech products. Real case studies from African youth.">
+    <meta name="keywords" content="affiliate marketing Kenya, make money online Tanzania, Jumia affiliate program, online commissions Uganda, passive income Africa, digital skills">
+    <meta name="author" content="Smart Money Hub Team">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Affiliate Marketing for Beginners in East Africa">
+    <meta property="og:description" content="Earn your first $100 with affiliate marketing. Step-by-step guide for African youth.">
+    
+    <!-- Favicon & Fonts -->
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/money-bag.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Reuse your main styles with modifications */
+        :root {
+            --primary: #2E8B57;
+            --primary-dark: #1E6B47;
+            --secondary: #FF6B35;
+            --accent: #FFD166;
+            --text-dark: #2D3436;
+            --text-light: #636E72;
+            --bg-light: #F9F9F9;
+            --bg-white: #FFFFFF;
+            --border: #DFE6E9;
+            --success: #10B981;
+            --warning: #F59E0B;
+            --danger: #EF4444;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header - Same as main site */
+        .main-header {
+            background-color: var(--bg-white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 0;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo-main {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+        
+        .logo-tagline {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            margin-top: -4px;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--primary);
+            font-weight: 600;
+            margin: 30px 0;
+            text-decoration: none;
+        }
+        
+        .back-button:hover {
+            color: var(--primary-dark);
+        }
+        
+        /* Article Content Styles */
+        .article-header {
+            text-align: center;
+            padding: 60px 0 40px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            margin-bottom: 40px;
+        }
+        
+        .article-header h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .article-meta {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .article-meta span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .content-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 40px;
+            padding: 40px 0;
+        }
+        
+        .article-content {
+            background-color: var(--bg-white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .sidebar {
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+        }
+        
+        /* Content Sections */
+        .content-section {
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .section-label {
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+        
+        .info-box {
+            background-color: var(--bg-light);
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+            margin: 25px 0;
+        }
+        
+        .info-box h4 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .earning-calc {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+        }
+        
+        .earning-calc h3 {
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .case-study {
+            background-color: var(--bg-light);
+            border: 2px solid var(--accent);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 25px 0;
+        }
+        
+        .case-study-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .case-study-avatar {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        
+        .step-guide {
+            counter-reset: step-counter;
+            margin: 30px 0;
+        }
+        
+        .step {
+            display: flex;
+            margin-bottom: 25px;
+            position: relative;
+            padding-left: 60px;
+        }
+        
+        .step::before {
+            counter-increment: step-counter;
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        /* Affiliate Tables */
+        .affiliate-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background-color: var(--bg-white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .affiliate-table th {
+            background-color: var(--primary);
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+        
+        .affiliate-table td {
+            padding: 15px;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .affiliate-table tr:hover {
+            background-color: var(--bg-light);
+        }
+        
+        .commission-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            background-color: var(--success);
+            color: white;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        
+        /* Sidebar Components */
+        .sidebar-card {
+            background-color: var(--bg-white);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 25px;
+        }
+        
+        .sidebar-card h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        .resource-list {
+            list-style: none;
+        }
+        
+        .resource-list li {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .resource-list li:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .resource-list a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-dark);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .resource-list a:hover {
+            color: var(--primary);
+            transform: translateX(5px);
+        }
+        
+        .cta-box {
+            background: linear-gradient(135deg, var(--secondary) 0%, #e55a2b 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        
+        .cta-box h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: white;
+            color: var(--secondary);
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        /* Footer */
+        .main-footer {
+            background-color: var(--text-dark);
+            color: white;
+            padding: 50px 0 20px;
+            margin-top: 60px;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.5);
+            font-size: 0.875rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .content-wrapper {
+                grid-template-columns: 1fr;
+            }
+            
+            .sidebar {
+                position: static;
+                order: -1;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .article-content {
+                padding: 25px;
+            }
+            
+            .article-meta {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">SMH</div>
+                    <div class="logo-text">
+                        <div class="logo-main">SMART MONEY HUB</div>
+                        <div class="logo-tagline">Online Income for East African Youth</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Back Button -->
+    <div class="container">
+        <a href="index.html" class="back-button">
+            <i class="fas fa-arrow-left"></i> Back to Home
+        </a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-header">
+        <div class="container">
+            <h1>Affiliate Marketing for Beginners in East Africa</h1>
+            <p>Earn Your First $100 with Zero Investment - Complete 2024 Guide</p>
+            <div class="article-meta">
+                <span><i class="far fa-clock"></i> 15 min read</span>
+                <span><i class="far fa-calendar"></i> Updated: October 2024</span>
+                <span><i class="fas fa-chart-line"></i> 12,845 reads</span>
+                <span><i class="fas fa-share-alt"></i> 524 shares</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="content-wrapper">
+            <!-- Main Article Content -->
+            <main class="article-content">
+                <!-- Introduction -->
+                <div class="content-section">
+                    <div class="section-label">INTRODUCTION</div>
+                    <h2>From Zero to $500/month: My Affiliate Marketing Journey in Nairobi</h2>
+                    <p>Last year, I was a broke university student in Nairobi struggling to afford data bundles. Today, I'm earning <strong>KES 50,000+ monthly</strong> recommending products I love. Here's exactly how I did it, and how YOU can too.</p>
+                    
+                    <div class="info-box">
+                        <h4><i class="fas fa-lightbulb"></i> Quick Takeaway</h4>
+                        <p><strong>Affiliate marketing</strong> means earning commissions by promoting other people's products. In East Africa, you can promote Jumia products, Amazon items (with shipping tips), and tech products. No inventory, no customer service, just recommendations.</p>
+                    </div>
+                </div>
+
+                <!-- Real Earning Calculator -->
+                <div class="earning-calc">
+                    <h3><i class="fas fa-calculator"></i> Realistic Earning Potential</h3>
+                    <p>Based on actual student results in Kenya/Tanzania:</p>
+                    <ul style="margin: 15px 0; padding-left: 20px;">
+                        <li><strong>Month 1-3:</strong> KES 5,000-15,000 (Learning phase)</li>
+                        <li><strong>Month 4-6:</strong> KES 20,000-40,000 (Optimization)</li>
+                        <li><strong>Month 7-12:</strong> KES 50,000-100,000+ (Scale)</li>
+                    </ul>
+                    <p><em>David from University of Nairobi: "I made KES 8,200 in my first month just promoting phone accessories!"</em></p>
+                </div>
+
+                <!-- Step-by-Step Guide -->
+                <div class="content-section">
+                    <div class="section-label">STEP-BY-STEP GUIDE</div>
+                    <h2>7 Steps to Start Today (Even as a Student)</h2>
+                    
+                    <div class="step-guide">
+                        <div class="step">
+                            <div>
+                                <h3>Step 1: Choose Your Niche</h3>
+                                <p><strong>Best niches for East Africa:</strong> Smartphones & accessories, laptops & tech gadgets, home office equipment, educational resources, online courses.</p>
+                                <p><strong>My recommendation:</strong> Start with what you know. Are you a tech enthusiast? Gaming fan? Use your existing knowledge.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div>
+                                <h3>Step 2: Join Affiliate Programs</h3>
+                                <p><strong>Local (Highest Conversion):</strong></p>
+                                <ul style="margin: 10px 0 10px 20px;">
+                                    <li><a href="https://affiliate.jumia.com" target="_blank">Jumia Affiliate Program</a> - 5-10% commission</li>
+                                    <li>KiliMall (Tanzania) - 5-7% commission</li>
+                                    <li>Tech brands with local presence</li>
+                                </ul>
+                                <p><strong>International:</strong> Amazon Associates (2-5%), ShareASale, ClickBank, Coursera Affiliate</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div>
+                                <h3>Step 3: Create Your Platform</h3>
+                                <p>You don't need a website to start! Begin with:</p>
+                                <ul style="margin: 10px 0 10px 20px;">
+                                    <li><strong>Instagram/TikTok:</strong> Product reviews, tech tutorials</li>
+                                    <li><strong>WhatsApp/Telegram:</strong> Curated tech deals</li>
+                                    <li><strong>Facebook Page:</strong> Niche-specific recommendations</li>
+                                    <li><strong>Blog (later):</strong> For SEO traffic</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div>
+                                <h3>Step 4: Create Valuable Content</h3>
+                                <p>Focus on helping people solve problems:</p>
+                                <ul style="margin: 10px 0 10px 20px;">
+                                    <li>"Best laptops for students under KES 50,000"</li>
+                                    <li>"How to save data bundles with these apps"</li>
+                                    <li>"Affordable home office setup for freelancers"</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div>
+                                <h3>Step 5: Track Your Results</h3>
+                                <p>Use free tools to track what converts:</p>
+                                <ul style="margin: 10px 0 10px 20px;">
+                                    <li>Bitly (link shortening with analytics)</li>
+                                    <li>Google Analytics (for websites)</li>
+                                    <li>Built-in analytics on affiliate platforms</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div>
+                                <h3>Step 6: Optimize Your Strategy</h3>
+                                <p>Based on what works:</p>
+                                <ul style="margin: 10px 0 10px 20px;">
+                                    <li>Double down on high-converting products</li>
+                                    <li>Improve your content based on engagement</li>
+                                    <li>Test different call-to-action styles</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div>
+                                <h3>Step 7: Scale Your Income</h3>
+                                <p>Once you have a winning formula:</p>
+                                <ul style="margin: 10px 0 10px 20px;">
+                                    <li>Create multiple income streams</li>
+                                    <li>Build an email list</li>
+                                    <li>Consider creating your own digital products</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Studies -->
+                <div class="content-section">
+                    <div class="section-label">REAL CASE STUDIES</div>
+                    <h2>Success Stories from East African Youth</h2>
+                    
+                    <div class="case-study">
+                        <div class="case-study-header">
+                            <div class="case-study-avatar">JK</div>
+                            <div>
+                                <h3>James Kariuki, 24 - University of Nairobi</h3>
+                                <p><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+                            </div>
+                        </div>
+                        <p><strong>Niche:</strong> Tech gadgets for students</p>
+                        <p><strong>Platform:</strong> Instagram + WhatsApp</p>
+                        <p><strong>Results:</strong> Started with KES 3,200 in Month 1, now averaging KES 45,000/month</p>
+                        <p><strong>Key Strategy:</strong> "I created 'Tech Tuesday' posts showing affordable gadgets under KES 5,000. Every Tuesday, I post 3 products with my affiliate links."</p>
+                        <p><strong>Biggest Sale:</strong> "A student bought a laptop through my link - earned KES 4,500 commission!"</p>
+                    </div>
+                    
+                    <div class="case-study">
+                        <div class="case-study-header">
+                            <div class="case-study-avatar">PM</div>
+                            <div>
+                                <h3>Peter Mwangi, 21 - Jomo Kenyatta University</h3>
+                                <p><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+                            </div>
+                        </div>
+                        <p><strong>Niche:</strong> Online courses & digital skills</p>
+                        <p><strong>Platform:</strong> Blog + YouTube</p>
+                        <p><strong>Results:</strong> KES 32,000 in Month 4, now KES 75,000/month</p>
+                        <p><strong>Key Strategy:</strong> "I review online courses that teach digital skills. Every time someone enrolls through my link, I earn 30-50% commission."</p>
+                        <p><strong>Tip:</strong> "Focus on high-ticket digital products - the commissions are much higher!"</p>
+                    </div>
+                    
+                    <div class="case-study">
+                        <div class="case-study-header">
+                            <div class="case-study-avatar">ST</div>
+                            <div>
+                                <h3>Samson Temba, 23 - University of Dar es Salaam</h3>
+                                <p><i class="fas fa-map-marker-alt"></i> Dar es Salaam, Tanzania</p>
+                            </div>
+                        </div>
+                        <p><strong>Niche:</strong> Home office & productivity tools</p>
+                        <p><strong>Platform:</strong> TikTok + Blog</p>
+                        <p><strong>Results:</strong> KES 18,000 in Month 2, now KES 55,000/month</p>
+                        <p><strong>Key Strategy:</strong> "I show affordable home office setups for remote workers. Many people started working from home after COVID."</p>
+                        <p><strong>Tip:</strong> "Create comparison videos - 'Product A vs Product B' gets high engagement!"</p>
+                    </div>
+                </div>
+
+                <!-- Affiliate Program Comparison -->
+                <div class="content-section">
+                    <div class="section-label">PROGRAM COMPARISON</div>
+                    <h2>Best Affiliate Programs for East Africa</h2>
+                    
+                    <table class="affiliate-table">
+                        <thead>
+                            <tr>
+                                <th>Program</th>
+                                <th>Commission</th>
+                                <th>Payout</th>
+                                <th>Best For</th>
+                                <th>Difficulty</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Jumia Affiliate</strong></td>
+                                <td><span class="commission-badge">5-10%</span></td>
+                                <td>30 days, M-Pesa</td>
+                                <td>Beginners, local products</td>
+                                <td>Easy ★★★☆☆</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Amazon Associates</strong></td>
+                                <td><span class="commission-badge">1-5%</span></td>
+                                <td>60 days, PayPal</td>
+                                <td>International products</td>
+                                <td>Medium ★★★★☆</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Coursera Affiliate</strong></td>
+                                <td><span class="commission-badge">20-45%</span></td>
+                                <td>45 days, PayPal</td>
+                                <td>Digital education</td>
+                                <td>Medium ★★★☆☆</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Digital Products</strong></td>
+                                <td><span class="commission-badge">30-70%</span></td>
+                                <td>Instant, PayPal</td>
+                                <td>High earnings potential</td>
+                                <td>Hard ★★★★★</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Hosting Companies</strong></td>
+                                <td><span class="commission-badge">$50-100+</span></td>
+                                <td>Monthly, PayPal</td>
+                                <td>Web developers</td>
+                                <td>Medium ★★★★☆</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Common Mistakes -->
+                <div class="content-section">
+                    <div class="section-label">AVOID THESE MISTAKES</div>
+                    <h2>7 Mistakes That Cost Me Money (Learn From Me!)</h2>
+                    
+                    <div class="info-box" style="border-left-color: var(--danger);">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Critical Mistakes</h4>
+                        <ol style="margin: 10px 0 10px 20px;">
+                            <li><strong>Promoting everything:</strong> Start with 1-2 niches max</li>
+                            <li><strong>No disclosure:</strong> Always say "This is an affiliate link"</li>
+                            <li><strong>Buying fake followers:</strong> Real engagement beats numbers</li>
+                            <li><strong>Ignoring analytics:</strong> Track what converts</li>
+                            <li><strong>Giving up too soon:</strong> It takes 3-6 months to see results</li>
+                            <li><strong>Spamming:</strong> Provide value first, promote second</li>
+                            <li><strong>Not testing products:</strong> Only promote what you'd buy yourself</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Action Plan -->
+                <div class="content-section">
+                    <div class="section-label">YOUR ACTION PLAN</div>
+                    <h2>Start Today: 30-Minute Setup</h2>
+                    
+                    <div class="info-box" style="border-left-color: var(--success);">
+                        <h4><i class="fas fa-rocket"></i> Immediate Actions</h4>
+                        <p><strong>Right Now (15 minutes):</strong></p>
+                        <ol style="margin: 10px 0 10px 20px;">
+                            <li>Sign up for Jumia Affiliate Program</li>
+                            <li>Choose your niche (tech/education/digital products)</li>
+                            <li>Create an Instagram/TikTok account dedicated to your niche</li>
+                        </ol>
+                        
+                        <p><strong>This Week (1 hour):</strong></p>
+                        <ol style="margin: 10px 0 10px 20px;">
+                            <li>Post 3 helpful tips in your niche (no links yet)</li>
+                            <li>Find 3 products you genuinely like in your niche</li>
+                            <li>Create your first "recommendation" post with affiliate link</li>
+                        </ol>
+                        
+                        <p><strong>First Month Goal:</strong> 10 posts, 100 followers, first commission!</p>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- Quick Links -->
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-bolt"></i> Quick Start Resources</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <a href="https://affiliate.jumia.com" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Jumia Affiliate Signup</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-download"></i>
+                                <span>Free Affiliate Tracking Sheet</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-video"></i>
+                                <span>Video: Getting Your First Sale</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-users"></i>
+                                <span>Join Our WhatsApp Group</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- CTA Box -->
+                <div class="cta-box">
+                    <h3>Ready to Start Earning?</h3>
+                    <p>Get my <strong>free</strong> "Affiliate Marketing Starter Kit" including:</p>
+                    <ul style="text-align: left; margin: 15px 0; font-size: 0.9rem;">
+                        <li>Top 10 converting niches in Africa</li>
+                        <li>Email templates for brand partnerships</li>
+                        <li>Monthly income tracking spreadsheet</li>
+                    </ul>
+                    <a href="#" class="cta-button">
+                        <i class="fas fa-gift"></i> Get Free Kit
+                    </a>
+                </div>
+
+                <!-- Related Articles -->
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-book-open"></i> Continue Learning</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <a href="dropshipping-africa.html">
+                                <i class="fas fa-truck"></i>
+                                <span>Dropshipping in Africa Guide</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="freelancing.html">
+                                <i class="fas fa-laptop-code"></i>
+                                <span>Freelancing Skills Guide</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-camera"></i>
+                                <span>Content Creation for Beginners</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Tools & Resources -->
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-tools"></i> Essential Tools</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <a href="https://bitly.com" target="_blank">
+                                <i class="fas fa-link"></i>
+                                <span>Bitly (Link Shortener)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://canva.com" target="_blank">
+                                <i class="fas fa-palette"></i>
+                                <span>Canva (Graphics)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://trello.com" target="_blank">
+                                <i class="fas fa-tasks"></i>
+                                <span>Trello (Organization)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>SMART MONEY HUB</h3>
+                    <p>Helping East African youth build sustainable online income streams.</p>
+                </div>
+                <div>
+                    <h3>Categories</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="affiliate-marketing.html" style="color: rgba(255,255,255,0.7);">Affiliate Marketing</a></li>
+                        <li><a href="dropshipping-africa.html" style="color: rgba(255,255,255,0.7);">Dropshipping</a></li>
+                        <li><a href="freelancing.html" style="color: rgba(255,255,255,0.7);">Freelancing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Connect</h3>
+                    <p>Nairobi, Kenya</p>
+                    <p>contact@smartmoneyhub.co.ke</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 SMART MONEY HUB. All rights reserved. | <a href="#" style="color: rgba(255,255,255,0.7);">Affiliate Disclosure</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add click tracking for affiliate links
+            document.querySelectorAll('a[href*="jumia"], a[href*="amazon"]').forEach(link => {
+                link.addEventListener('click', function() {
+                    console.log('Affiliate link clicked:', this.href);
+                    // In real site, add analytics tracking here
+                });
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if(targetId !== '#') {
+                        const targetElement = document.querySelector(targetId);
+                        if(targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 100,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+            
+            // Console welcome
+            console.log('Affiliate Marketing Guide loaded. Start your journey today!');
+            
+            // Track page views
+            console.log(`Page viewed: ${document.title}`);
+            console.log(`Date: ${new Date().toLocaleDateString()}`);
+        });
+
+        // Track affiliate clicks
+        document.querySelectorAll('a[href*="jumia"], a[href*="shopify"], a[href*="amazon"]').forEach(link => {
+            link.addEventListener('click', function() {
+                console.log(`Affiliate click: ${this.href}`);
+                // In future, add Google Analytics here
+            });
+        });
+    </script>
+</body>
+</html>

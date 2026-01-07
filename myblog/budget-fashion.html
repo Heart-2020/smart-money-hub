@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Fashion for Students in East Africa | KERYN'S CORNER</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Campus style guides under KES 3,000. Affordable fashion tips for students in Kenya, Tanzania, Uganda. Local shopping guides and outfit ideas.">
+    <meta name="keywords" content="student fashion Kenya, affordable style Tanzania, campus outfits Uganda, thrift shopping Nairobi, budget fashion Africa">
+    
+    <!-- Styles -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #9C27B0;
+            --secondary: #FF6B35;
+            --accent: #FFD166;
+        }
+        
+        .article-header {
+            background: linear-gradient(135deg, #7B1FA2 0%, #9C27B0 100%);
+        }
+        
+        .outfit-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+        
+        .outfit-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .outfit-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .outfit-image {
+            height: 200px;
+            background: linear-gradient(45deg, #f3e5f5, #e1bee7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 3rem;
+        }
+        
+        .outfit-content {
+            padding: 20px;
+        }
+        
+        .price-tag {
+            display: inline-block;
+            padding: 5px 12px;
+            background-color: var(--success);
+            color: white;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin: 10px 0;
+        }
+        
+        .store-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .store-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .seasonal-section {
+            background: linear-gradient(45deg, #f3e5f5, #fff);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 25px 0;
+        }
+        
+        .lookbook-preview {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            padding: 15px 0;
+            margin: 20px 0;
+        }
+        
+        .lookbook-item {
+            flex: 0 0 auto;
+            width: 150px;
+            text-align: center;
+        }
+        
+        .lookbook-image {
+            height: 150px;
+            background: #e1bee7;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        /* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Styles */
+.main-header {
+    background: linear-gradient(135deg, #6A1B9A 0%, #9C27B0 100%);
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    gap: 15px;
+}
+
+.logo-icon {
+    width: 50px;
+    height: 50px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-main {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
+
+.logo-tagline {
+    font-size: 0.85rem;
+    opacity: 0.9;
+    margin-top: 2px;
+}
+
+/* Back Button */
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 12px 0;
+    margin: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    color: #7B1FA2;
+    transform: translateX(-5px);
+}
+
+/* Article Header */
+.article-header {
+    background: linear-gradient(135deg, #7B1FA2 0%, #9C27B0 100%);
+    color: white;
+    padding: 40px 0;
+    margin-bottom: 40px;
+    border-radius: 0 0 20px 20px;
+}
+
+.article-header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.article-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+.article-meta {
+    display: flex;
+    gap: 20px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.article-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Content Layout */
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 40px;
+    margin: 40px 0;
+}
+
+@media (max-width: 992px) {
+    .content-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Main Content */
+.article-content {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.content-section {
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.content-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.section-label {
+    display: inline-block;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    color: #2C3E50;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    color: #34495E;
+    margin: 20px 0 10px;
+    font-size: 1.4rem;
+}
+
+h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    color: #2C3E50;
+    margin: 15px 0 10px;
+    font-size: 1.2rem;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* Lists */
+ul, ol {
+    margin: 15px 0;
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+/* Info Box */
+.info-box {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-left: 4px solid var(--primary);
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.info-box h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary);
+    margin-top: 0;
+}
+
+/* Outfit Grid */
+.outfit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.outfit-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border: 1px solid #e9ecef;
+}
+
+.outfit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.outfit-image {
+    height: 200px;
+    background: linear-gradient(45deg, #f3e5f5, #e1bee7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-size: 3rem;
+}
+
+.outfit-content {
+    padding: 20px;
+}
+
+.outfit-content h3 {
+    font-size: 1.3rem;
+    margin-top: 0;
+    color: var(--primary);
+}
+
+.price-tag {
+    display: inline-block;
+    padding: 5px 12px;
+    background: linear-gradient(90deg, var(--secondary), #FF8B35);
+    color: white;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+/* Store List */
+.store-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.store-card {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #e9ecef;
+}
+
+.store-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.store-card h4 {
+    color: var(--primary);
+    margin-top: 0;
+    font-size: 1.1rem;
+}
+
+.store-card p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+/* Seasonal Section */
+.seasonal-section {
+    background: linear-gradient(135deg, #f9f3fc 0%, #f3e5f5 100%);
+    padding: 25px;
+    border-radius: 12px;
+    margin: 25px 0;
+    border: 1px solid #e1bee7;
+}
+
+/* Case Study */
+.case-study {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid var(--accent);
+    margin: 20px 0;
+}
+
+.case-study-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.case-study-avatar {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/* Lookbook Preview */
+.lookbook-preview {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 15px 0;
+    margin: 20px 0;
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary) #f0f0f0;
+}
+
+.lookbook-preview::-webkit-scrollbar {
+    height: 6px;
+}
+
+.lookbook-preview::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 10px;
+}
+
+.lookbook-preview::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 10px;
+}
+
+.lookbook-item {
+    flex: 0 0 auto;
+    width: 150px;
+    text-align: center;
+}
+
+.lookbook-image {
+    height: 150px;
+    background: linear-gradient(45deg, #e1bee7, #f3e5f5);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-size: 2rem;
+}
+
+/* CTA Button */
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(156, 39, 176, 0.3);
+    color: white;
+}
+
+/* Sidebar */
+.sidebar {
+    position: sticky;
+    top: 120px;
+    height: fit-content;
+}
+
+.sidebar-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+.sidebar-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary);
+    margin-top: 0;
+    font-size: 1.3rem;
+}
+
+.resource-list {
+    list-style: none;
+    padding: 0;
+}
+
+.resource-list li {
+    margin-bottom: 12px;
+}
+
+.resource-list a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #555;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.resource-list a:hover {
+    background: #f8f9fa;
+    color: var(--primary);
+    transform: translateX(5px);
+}
+
+.resource-list i {
+    color: var(--primary);
+    font-size: 1.1rem;
+    width: 20px;
+}
+
+.cta-box {
+    background: linear-gradient(135deg, var(--primary), #7B1FA2);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.cta-box h3 {
+    color: white;
+    margin-top: 0;
+}
+
+.cta-box p {
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 15px;
+}
+
+.cta-box .cta-button {
+    background: white;
+    color: var(--primary);
+}
+
+.cta-box .cta-button:hover {
+    background: var(--accent);
+    color: #333;
+}
+
+/* Footer */
+.main-footer {
+    background: linear-gradient(135deg, #2C3E50 0%, #4A6278 100%);
+    color: white;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer-bottom p {
+    color: rgba(255,255,255,0.7);
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .article-header h1 {
+        font-size: 2rem;
+    }
+    
+    .article-header p {
+        font-size: 1rem;
+    }
+    
+    .article-meta {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .outfit-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .store-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .lookbook-item {
+        width: 120px;
+    }
+    
+    .lookbook-image {
+        height: 120px;
+    }
+    
+    .content-wrapper {
+        gap: 25px;
+    }
+    
+    .article-content {
+        padding: 20px;
+    }
+    
+    .sidebar-card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .logo {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .logo-text {
+        align-items: center;
+    }
+    
+    .article-header {
+        padding: 30px 0;
+    }
+    
+    .container {
+        padding: 0 15px;
+    }
+}
+
+/* Animation for cards */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.content-section {
+    animation: fadeInUp 0.5s ease-out;
+}
+
+.content-section:nth-child(2) { animation-delay: 0.1s; }
+.content-section:nth-child(3) { animation-delay: 0.2s; }
+.content-section:nth-child(4) { animation-delay: 0.3s; }
+.content-section:nth-child(5) { animation-delay: 0.4s; }
+.content-section:nth-child(6) { animation-delay: 0.5s; }
+.content-section:nth-child(7) { animation-delay: 0.6s; }
+.content-section:nth-child(8) { animation-delay: 0.7s; }
+.content-section:nth-child(9) { animation-delay: 0.8s; }
+
+/* Print Styles */
+@media print {
+    .main-header,
+    .back-button,
+    .sidebar,
+    .main-footer,
+    .cta-button {
+        display: none;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .article-content {
+        box-shadow: none;
+        padding: 0;
+    }
+    
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    .outfit-card,
+    .store-card,
+    .info-box,
+    .seasonal-section {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">KC</div>
+                    <div class="logo-text">
+                        <div class="logo-main">KERYN'S CORNER</div>
+                        <div class="logo-tagline">Money & Style for East African Youth</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <a href="index.html" class="back-button">
+            <i class="fas fa-arrow-left"></i> Back to Home
+        </a>
+    </div>
+
+    <div class="article-header">
+        <div class="container">
+            <h1>Budget Fashion for Students in East Africa</h1>
+            <p>Campus Style Under KES 3,000 - Complete 2024 Guide</p>
+            <div class="article-meta">
+                <span><i class="far fa-clock"></i> 12 min read</span>
+                <span><i class="far fa-calendar"></i> October 2024</span>
+                <span><i class="fas fa-heart"></i> 15,234 reads</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="content-wrapper">
+            <main class="article-content">
+                <!-- Introduction -->
+                <div class="content-section">
+                    <div class="section-label">STUDENT STYLE</div>
+                    <h2>Looking Great on a Student Budget is Possible!</h2>
+                    <p>As a former university student in Nairobi, I know the struggle: limited budget but wanting to look put-together for lectures, presentations, and social events. I've created this guide to help you build a versatile wardrobe for under KES 15,000 total.</p>
+                    
+                    <div class="info-box">
+                        <h4><i class="fas fa-graduation-cap"></i> Student Fashion Reality</h4>
+                        <p><strong>Average student clothing budget:</strong> KES 2,000-5,000/month</p>
+                        <p><strong>Key needs:</strong> Versatile pieces, comfort for long days, professional enough for internships</p>
+                        <p><strong>Challenge:</strong> Fast fashion is tempting but poor quality</p>
+                        <p><strong>Solution:</strong> Strategic shopping + mixing basics</p>
+                    </div>
+                </div>
+
+                <!-- Complete Outfits -->
+                <div class="content-section">
+                    <div class="section-label">COMPLETE OUTFITS</div>
+                    <h2>7 Campus Looks Under KES 3,000 Each</h2>
+                    
+                    <div class="outfit-grid">
+                        <!-- Outfit 1 -->
+                        <div class="outfit-card">
+                            <div class="outfit-image">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="outfit-content">
+                                <h3>Lecture Day Comfort</h3>
+                                <div class="price-tag">KES 2,850 total</div>
+                                <ul>
+                                    <li>Plain t-shirt: KES 400 (Toi Market)</li>
+                                    <li>Jeans: KES 1,200 (Gikomba)</li>
+                                    <li>Comfortable sneakers: KES 800 (Bata sale)</li>
+                                    <li>Backpack: KES 450 (Nairobi CBD)</li>
+                                </ul>
+                                <p><strong>Style tip:</strong> Roll jeans slightly for casual look</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Outfit 2 -->
+                        <div class="outfit-card">
+                            <div class="outfit-image">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="outfit-content">
+                                <h3>Presentation Professional</h3>
+                                <div class="price-tag">KES 2,950 total</div>
+                                <ul>
+                                    <li>Button-down shirt: KES 850 (Mr. Price)</li>
+                                    <li>Black trousers: KES 1,100 (Gikomba)</li>
+                                    <li>Leather shoes: KES 800 (second-hand)</li>
+                                    <li>Watch: KES 200 (street vendor)</li>
+                                </ul>
+                                <p><strong>Style tip:</strong> Iron everything for crisp look</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Outfit 3 -->
+                        <div class="outfit-card">
+                            <div class="outfit-image">
+                                <i class="fas fa-coffee"></i>
+                            </div>
+                            <div class="outfit-content">
+                                <h3>Weekend Casual</h3>
+                                <div class="price-tag">KES 2,400 total</div>
+                                <ul>
+                                    <li>Graphic tee: KES 500 (local designer)</li>
+                                    <li>Shorts: KES 600 (Toi Market)</li>
+                                    <li>Sandals: KES 800 (Nakumatt)</li>
+                                    <li>Sunglasses: KES 500 (CBD streets)</li>
+                                </ul>
+                                <p><strong>Style tip:</strong> Support local designers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shopping Guides -->
+                <div class="content-section">
+                    <div class="section-label">SHOPPING GUIDE</div>
+                    <h2>Where to Shop in East Africa (Budget-Friendly)</h2>
+                    
+                    <h3>Nairobi, Kenya:</h3>
+                    <div class="store-list">
+                        <div class="store-card">
+                            <h4>Gikomba Market</h4>
+                            <p><strong>Best for:</strong> Jeans, jackets</p>
+                            <p><strong>Price range:</strong> KES 200-1,500</p>
+                            <p><strong>Tip:</strong> Go early, bargain hard</p>
+                        </div>
+                        <div class="store-card">
+                            <h4>Toi Market</h4>
+                            <p><strong>Best for:</strong> T-shirts, basics</p>
+                            <p><strong>Price range:</strong> KES 100-800</p>
+                            <p><strong>Tip:</strong> Check for stains</p>
+                        </div>
+                        <div class="store-card">
+                            <h4>Mr. Price</h4>
+                            <p><strong>Best for:</strong> New basics</p>
+                            <p><strong>Price range:</strong> KES 500-2,000</p>
+                            <p><strong>Tip:</strong> Shop end-of-season sales</p>
+                        </div>
+                    </div>
+                    
+                    <h3>Dar es Salaam, Tanzania:</h3>
+                    <div class="store-list">
+                        <div class="store-card">
+                            <h4>Kariakoo Market</h4>
+                            <p><strong>Best for:</strong> Kitenge fabrics</p>
+                            <p><strong>Price range:</strong> TZS 5,000-20,000</p>
+                        </div>
+                        <div class="store-card">
+                            <h4>Machinga Complex</h4>
+                            <p><strong>Best for:</strong> Shoes, accessories</p>
+                            <p><strong>Price range:</strong> TZS 3,000-15,000</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seasonal Guide -->
+                <div class="content-section">
+                    <div class="seasonal-section">
+                        <div class="section-label">SEASONAL GUIDE</div>
+                        <h2>Dressing for East African Weather</h2>
+                        
+                        <h3>Rainy Season (March-May, October-November):</h3>
+                        <ul>
+                            <li><strong>Essential:</strong> Waterproof jacket (KES 1,500-3,000)</li>
+                            <li><strong>Footwear:</strong> Rubber shoes or waterproof boots</li>
+                            <li><strong>Fabrics:</strong> Quick-dry materials</li>
+                            <li><strong>Pro tip:</strong> Keep spare socks in backpack</li>
+                        </ul>
+                        
+                        <h3>Hot & Dry Season (December-February, June-September):</h3>
+                        <ul>
+                            <li><strong>Essential:</strong> Light cotton/linen</li>
+                            <li><strong>Colors:</strong> Light colors reflect heat</li>
+                            <li><strong>Accessories:</strong> Hat, sunglasses</li>
+                            <li><strong>Pro tip:</strong> Carry a small towel for sweat</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Thrift Shopping Guide -->
+                <div class="content-section">
+                    <div class="section-label">THRIFT SMART</div>
+                    <h2>Thrift Shopping Guide for Students</h2>
+                    
+                    <div class="info-box">
+                        <h4><i class="fas fa-recycle"></i> Why Thrift?</h4>
+                        <p><strong>Savings:</strong> 70-90% off retail prices</p>
+                        <p><strong>Unique finds:</strong> Vintage pieces nobody else has</p>
+                        <p><strong>Sustainability:</strong> Reduces fashion waste</p>
+                        <p><strong>Quality:</strong> Older items often better made</p>
+                    </div>
+                    
+                    <h3>What to Look For:</h3>
+                    <ul>
+                        <li><strong>Denim jackets:</strong> Timeless, durable</li>
+                        <li><strong>Leather shoes:</strong> Can be polished like new</li>
+                        <li><strong>Basic tees:</strong> Look for 100% cotton</li>
+                        <li><strong>Accessories:</strong> Belts, bags, scarves</li>
+                    </ul>
+                    
+                    <h3>Inspection Checklist:</h3>
+                    <ol>
+                        <li>Check seams and stitching</li>
+                        <li>Look for stains (armpits, collars)</li>
+                        <li>Check zippers and buttons</li>
+                        <li>Smell test (mold/mustiness)</li>
+                        <li>Try everything on</li>
+                    </ol>
+                </div>
+
+                <!-- Case Study -->
+                <div class="content-section">
+                    <div class="section-label">CASE STUDY</div>
+                    <h2>Building a Capsule Wardrobe on KES 10,000</h2>
+                    
+                    <div class="case-study">
+                        <div class="case-study-header">
+                            <div class="case-study-avatar">WN</div>
+                            <div>
+                                <h3>Winnie Njeri, 21 - University of Nairobi</h3>
+                                <p><i class="fas fa-tshirt"></i> 30+ outfits from 15 items</p>
+                            </div>
+                        </div>
+                        
+                        <h4>Winnie's Capsule Wardrobe:</h4>
+                        <p><strong>Investment:</strong> KES 9,850 over 3 months</p>
+                        
+                        <div class="info-box">
+                            <h4><i class="fas fa-list"></i> Wardrobe Breakdown</h4>
+                            <p><strong>Tops (KES 4,200):</strong> 2 white tees, 2 black tees, 1 striped shirt, 1 button-down, 1 sweater</p>
+                            <p><strong>Bottoms (KES 3,500):</strong> 1 blue jeans, 1 black jeans, 1 black trousers, 1 skirt</p>
+                            <p><strong>Shoes (KES 1,500):</strong> White sneakers, black flats, shower shoes</p>
+                            <p><strong>Accessories (KES 650):</strong> 2 belts, 1 watch, 1 bag</p>
+                        </div>
+                        
+                        <h4>Winnie's Strategy:</h4>
+                        <p>"I shopped at Gikomba for basics and invested in one quality pair of jeans from Mr. Price. Everything mixes and matches. I can create 30+ different outfits from these 15 items."</p>
+                        
+                        <h4>Monthly Maintenance:</h4>
+                        <p>"Now I only buy 1-2 new pieces per month (KES 1,000 budget) to refresh my wardrobe. I sell or donate items I no longer wear."</p>
+                    </div>
+                </div>
+
+                <!-- Local Designers -->
+                <div class="content-section">
+                    <div class="section-label">SUPPORT LOCAL</div>
+                    <h2>Affordable East African Designers</h2>
+                    
+                    <div class="store-list">
+                        <div class="store-card">
+                            <h4>Kisua (Kenya)</h4>
+                            <p>Modern African prints</p>
+                            <p>KES 1,500-4,000</p>
+                            <p>Instagram: @kisuafrica</p>
+                        </div>
+                        <div class="store-card">
+                            <h4>Mille Collines (Rwanda)</h4>
+                            <p>Casual wear</p>
+                            <p>RWF 15,000-30,000</p>
+                            <p>Kigali-based</p>
+                        </div>
+                        <div class="store-card">
+                            <h4>Afro Chic (Tanzania)</h4>
+                            <p>Kitenge dresses</p>
+                            <p>TZS 25,000-50,000</p>
+                            <p>Dar es Salaam</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Keryn's Outfits Promotion -->
+                <div class="content-section">
+                    <div class="section-label">OUR BRAND</div>
+                    <h2>Introducing: KERYN'S OUTFITS</h2>
+                    
+                    <div class="info-box" style="background: linear-gradient(45deg, #f3e5f5, #e1bee7);">
+                        <h4><i class="fas fa-crown"></i> Campus-Ready Collections</h4>
+                        <p>We've launched our own affordable fashion line designed specifically for East African students:</p>
+                        
+                        <div class="lookbook-preview">
+                            <div class="lookbook-item">
+                                <div class="lookbook-image"></div>
+                                <p>Lecture Set: KES 2,500</p>
+                            </div>
+                            <div class="lookbook-item">
+                                <div class="lookbook-image"></div>
+                                <p>Presentation Set: KES 3,200</p>
+                            </div>
+                            <div class="lookbook-item">
+                                <div class="lookbook-image"></div>
+                                <p>Weekend Set: KES 2,800</p>
+                            </div>
+                        </div>
+                        
+                        <p><strong>Features:</strong> Student discounts, mix-and-match pieces, durable fabrics</p>
+                        <p><strong>Coming soon:</strong> Custom sizing for students</p>
+                        
+                        <a href="#" class="cta-button" style="background: var(--primary); color: white; display: inline-block; padding: 10px 20px; border-radius: 50px; margin-top: 15px;">
+                            <i class="fas fa-shopping-bag"></i> View Collection
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Action Plan -->
+                <div class="content-section">
+                    <div class="section-label">GET STARTED</div>
+                    <h2>30-Day Style Upgrade Challenge</h2>
+                    
+                    <div class="info-box">
+                        <h4><i class="fas fa-calendar-check"></i> Weekly Goals</h4>
+                        <p><strong>Week 1:</strong> Audit your current wardrobe</p>
+                        <p><strong>Week 2:</strong> Shop for 3 missing basics</p>
+                        <p><strong>Week 3:</strong> Learn 5 new outfit combinations</p>
+                        <p><strong>Week 4:</strong> Add 1 statement piece</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Total budget:</strong> KES 5,000 for the month</p>
+                        <p><strong>Result:</strong> 20+ new outfit combinations!</p>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> Shopping Map</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-map"></i>
+                                <span>Nairobi Thrift Store Map</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-calendar"></i>
+                                <span>Market Days Schedule</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-tag"></i>
+                                <span>Current Sales & Discounts</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="cta-box">
+                    <h3>Free Style Guide</h3>
+                    <p>Download my <strong>"Capsule Wardrobe Planner"</strong> including:</p>
+                    <ul style="text-align: left; margin: 15px 0; font-size: 0.9rem;">
+                        <li>Mix & match templates</li>
+                        <li>Seasonal shopping list</li>
+                        <li>Budget tracker</li>
+                    </ul>
+                    <a href="#" class="cta-button">
+                        <i class="fas fa-download"></i> Get Free Planner
+                    </a>
+                </div>
+
+                <div class="sidebar-card">
+                    <h3><i class="fas fa-sync-alt"></i> Related Content</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <a href="affiliate-marketing.html">
+                                <i class="fas fa-link"></i>
+                                <span>Make Money with Fashion</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="dropshipping-africa.html">
+                                <i class="fas fa-store"></i>
+                                <span>Start Fashion Store</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-camera"></i>
+                                <span>Style Photography Tips</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>© 2024 KERYN'S CORNER. <a href="index.html" style="color: rgba(255,255,255,0.7);">Back to Home</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fashion-specific interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            // Outfit cost calculator
+            function calculateOutfitCost() {
+                const outfits = document.querySelectorAll('.outfit-card');
+                outfits.forEach(outfit => {
+                    const priceTag = outfit.querySelector('.price-tag');
+                    if(priceTag) {
+                        const cost = priceTag.textContent.match(/(\d+,?\d*)/);
+                        if(cost) {
+                            const numericCost = parseInt(cost[0].replace(',', ''));
+                            console.log(`Outfit cost: KES ${numericCost.toLocaleString()}`);
+                        }
+                    }
+                });
+            }
+            
+            calculateOutfitCost();
+            
+            // Seasonal advice based on month
+            const month = new Date().getMonth();
+            let season = '';
+            if(month >= 2 && month <= 4) season = 'Long rains';
+            else if(month >= 10 && month <= 11) season = 'Short rains';
+            else if(month >= 5 && month <= 9) season = 'Cool dry';
+            else season = 'Hot dry';
+            
+            console.log(`Current season in East Africa: ${season}`);
+            
+            // Update seasonal advice
+            const seasonalSection = document.querySelector('.seasonal-section');
+            if(seasonalSection && season.includes('rain')) {
+                seasonalSection.innerHTML += `<div class="info-box" style="margin-top: 15px; border-left-color: #2196F3;">
+                    <h4><i class="fas fa-cloud-rain"></i> Current Season Advice (${season})</h4>
+                    <p>It's rainy season! Focus on waterproof items and quick-dry fabrics. Carry an umbrella and wear closed shoes.</p>
+                </div>`;
+            }
+        });
+
+        // Track page views
+console.log(`Page viewed: ${document.title}`);
+console.log(`Date: ${new Date().toLocaleDateString()}`);
+console.log(`Location: ${navigator.language}`);
+
+// Track affiliate clicks
+document.querySelectorAll('a[href*="jumia"], a[href*="shopify"], a[href*="amazon"]').forEach(link => {
+    link.addEventListener('click', function() {
+        console.log(`Affiliate click: ${this.href}`);
+        // In future, add Google Analytics here
+    });
+});
+    </script>
+</body>
+</html>

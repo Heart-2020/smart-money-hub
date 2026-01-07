@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | KERYN'S CORNER - Money & Style for East African Youth</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Get in touch with KERYN'S CORNER for business inquiries, collaborations, or questions about making money online and affordable fashion in East Africa.">
+    <meta name="keywords" content="contact KERYN'S CORNER, business inquiries Kenya, collaboration Tanzania, Uganda contact, East Africa blogging">
+    <meta name="author" content="Keryn">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Contact KERYN'S CORNER - Let's Build Together">
+    <meta property="og:description" content="Got questions about making money online or affordable fashion? We're here to help!">
+    
+    <!-- Favicon & Fonts -->
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/africa.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* ===== CSS VARIABLES ===== */
+        :root {
+            /* Brand Colors */
+            --primary: #2E8B57;          /* African Green */
+            --primary-dark: #1E6B47;
+            --secondary: #FF6B35;        /* African Orange */
+            --accent: #FFD166;           /* African Gold */
+            
+            /* Theme Colors */
+            --text-dark: #1F2937;
+            --text-light: #6B7280;
+            --bg-light: #F9FAFB;
+            --bg-white: #FFFFFF;
+            --border: #E5E7EB;
+            --success: #10B981;
+            --warning: #F59E0B;
+            --danger: #EF4444;
+            --info: #3B82F6;
+            
+            /* Spacing */
+            --space-xs: 0.5rem;
+            --space-sm: 1rem;
+            --space-md: 1.5rem;
+            --space-lg: 2rem;
+            --space-xl: 3rem;
+            
+            /* Typography */
+            --font-body: 'Poppins', sans-serif;
+            --font-heading: 'Montserrat', sans-serif;
+            
+            /* Transitions */
+            --transition: all 0.3s ease;
+            
+            /* Shadows */
+            --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* ===== RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-md);
+        }
+        
+        /* ===== HEADER ===== */
+        .main-header {
+            background-color: var(--bg-white);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: var(--space-sm) 0;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo-main {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+        
+        .logo-tagline {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            margin-top: -4px;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: var(--space-lg);
+            list-style: none;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            padding: var(--space-xs) 0;
+            position: relative;
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            cursor: pointer;
+        }
+        
+        /* ===== BACK BUTTON ===== */
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-sm);
+            color: var(--primary);
+            font-weight: 600;
+            margin: var(--space-lg) 0;
+            text-decoration: none;
+            padding: var(--space-sm) var(--space-md);
+            background-color: var(--bg-white);
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .back-button:hover {
+            transform: translateX(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        /* ===== PAGE HEADER ===== */
+        .page-header {
+            text-align: center;
+            padding: var(--space-xl) 0;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            margin-bottom: var(--space-xl);
+        }
+        
+        .page-header h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: var(--space-md);
+            color: white;
+        }
+        
+        .page-subtitle {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* ===== CONTACT GRID ===== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-xl);
+            margin-bottom: var(--space-xl);
+        }
+        
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* ===== CONTACT INFO ===== */
+        .contact-info {
+            background-color: var(--bg-white);
+            padding: var(--space-xl);
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+        }
+        
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-lg);
+        }
+        
+        .contact-method {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-md);
+            padding: var(--space-md);
+            border-radius: 12px;
+            transition: var(--transition);
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+        
+        .contact-method:hover {
+            background-color: var(--bg-light);
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+        
+        .method-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        
+        .method-content h3 {
+            margin-bottom: var(--space-xs);
+            font-size: 1.25rem;
+        }
+        
+        .method-content p {
+            color: var(--text-light);
+            margin-bottom: var(--space-sm);
+        }
+        
+        .method-link {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-xs);
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .method-link:hover {
+            color: var(--primary-dark);
+            transform: translateX(5px);
+        }
+        
+        /* ===== RESPONSE TIME CARD ===== */
+        .response-card {
+            background: linear-gradient(135deg, var(--secondary) 0%, #e55a2b 100%);
+            color: white;
+            padding: var(--space-lg);
+            border-radius: 12px;
+            margin-top: var(--space-lg);
+            text-align: center;
+        }
+        
+        .response-card h3 {
+            color: white;
+            margin-bottom: var(--space-sm);
+        }
+        
+        /* ===== CONTACT FORM ===== */
+        .contact-form-container {
+            background-color: var(--bg-white);
+            padding: var(--space-xl);
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+        }
+        
+        .form-header {
+            margin-bottom: var(--space-xl);
+        }
+        
+        .form-header h2 {
+            color: var(--primary);
+            margin-bottom: var(--space-sm);
+        }
+        
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-lg);
+        }
+        
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-xs);
+        }
+        
+        .form-group label {
+            font-weight: 600;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+        }
+        
+        .form-group label span {
+            color: var(--danger);
+        }
+        
+        .form-control {
+            padding: var(--space-md);
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(46, 139, 87, 0.1);
+        }
+        
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-md);
+        }
+        
+        @media (max-width: 768px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .submit-button {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            border: none;
+            padding: var(--space-md) var(--space-xl);
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-sm);
+        }
+        
+        .submit-button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .submit-button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        /* ===== FAQ SECTION ===== */
+        .faq-section {
+            margin: var(--space-xl) 0;
+            padding: var(--space-xl) 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .faq-section h2 {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+            color: var(--primary);
+        }
+        
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-md);
+        }
+        
+        .faq-item {
+            background-color: var(--bg-white);
+            padding: var(--space-lg);
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .faq-item:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .faq-question h3 {
+            font-size: 1.1rem;
+            color: var(--primary);
+        }
+        
+        .faq-toggle {
+            color: var(--primary);
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+        
+        .faq-answer {
+            color: var(--text-light);
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            margin-top: var(--space-sm);
+        }
+        
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+        
+        /* ===== SOCIAL CONNECT ===== */
+        .social-connect {
+            text-align: center;
+            padding: var(--space-xl) 0;
+            margin: var(--space-xl) 0;
+        }
+        
+        .social-connect h2 {
+            color: var(--primary);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-md);
+            flex-wrap: wrap;
+        }
+        
+        .social-icon {
+            width: 60px;
+            height: 60px;
+            background-color: var(--bg-white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-dark);
+            font-size: 1.5rem;
+            text-decoration: none;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .social-icon:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            color: white;
+        }
+        
+        .social-icon.whatsapp:hover {
+            background-color: #25D366;
+        }
+        
+        .social-icon.instagram:hover {
+            background: linear-gradient(45deg, #405DE6, #5851DB, #833AB4, #C13584, #E1306C, #FD1D1D);
+        }
+        
+        .social-icon.twitter:hover {
+            background-color: #1DA1F2;
+        }
+        
+        .social-icon.youtube:hover {
+            background-color: #FF0000;
+        }
+        
+        .social-icon.tiktok:hover {
+            background-color: #000000;
+        }
+        
+        .social-icon.facebook:hover {
+            background-color: #1877F2;
+        }
+        
+        .social-tooltip {
+            position: absolute;
+            bottom: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--text-dark);
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            white-space: nowrap;
+            opacity: 0;
+            transition: var(--transition);
+            pointer-events: none;
+        }
+        
+        .social-icon:hover .social-tooltip {
+            opacity: 1;
+            bottom: -35px;
+        }
+        
+        /* ===== LOCATION SECTION ===== */
+        .location-section {
+            background-color: var(--bg-white);
+            padding: var(--space-xl);
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            margin: var(--space-xl) 0;
+        }
+        
+        .location-section h2 {
+            color: var(--primary);
+            margin-bottom: var(--space-lg);
+            text-align: center;
+        }
+        
+        .location-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-xl);
+            align-items: center;
+        }
+        
+        @media (max-width: 768px) {
+            .location-content {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .location-info h3 {
+            margin-bottom: var(--space-md);
+            color: var(--text-dark);
+        }
+        
+        .location-details {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-md);
+        }
+        
+        .location-detail {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+        }
+        
+        .location-detail i {
+            color: var(--primary);
+            font-size: 1.2rem;
+            width: 30px;
+        }
+        
+        .map-placeholder {
+            background: linear-gradient(45deg, var(--bg-light), var(--border));
+            height: 300px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-light);
+        }
+        
+        /* ===== BUSINESS HOURS ===== */
+        .business-hours {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: var(--space-xl);
+            border-radius: 16px;
+            margin: var(--space-xl) 0;
+        }
+        
+        .business-hours h2 {
+            color: white;
+            margin-bottom: var(--space-lg);
+            text-align: center;
+        }
+        
+        .hours-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--space-md);
+        }
+        
+        .day-slot {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: var(--space-md);
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .day-slot.today {
+            background-color: rgba(255, 255, 255, 0.2);
+            border: 2px solid var(--accent);
+        }
+        
+        .day-slot h3 {
+            margin-bottom: var(--space-xs);
+            font-size: 1rem;
+        }
+        
+        /* ===== FOOTER ===== */
+        .main-footer {
+            background-color: var(--text-dark);
+            color: white;
+            padding: var(--space-xl) 0 0;
+            margin-top: var(--space-xl);
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-xl);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .footer-column h3 {
+            color: white;
+            margin-bottom: var(--space-lg);
+            font-size: 1.25rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: var(--space-sm);
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding: var(--space-lg) 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.875rem;
+        }
+        
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: var(--bg-white);
+                flex-direction: column;
+                padding: var(--space-md);
+                box-shadow: var(--shadow);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .contact-info,
+            .contact-form-container {
+                padding: var(--space-lg);
+            }
+            
+            .page-header {
+                padding: var(--space-lg) 0;
+            }
+        }
+        
+        /* ===== FORM VALIDATION STYLES ===== */
+        .form-group.error .form-control {
+            border-color: var(--danger);
+        }
+        
+        .error-message {
+            color: var(--danger);
+            font-size: 0.875rem;
+            margin-top: 4px;
+            display: none;
+        }
+        
+        .form-group.error .error-message {
+            display: block;
+        }
+        
+        .success-message {
+            background-color: #D1FAE5;
+            color: var(--success);
+            padding: var(--space-md);
+            border-radius: 8px;
+            margin-top: var(--space-md);
+            display: none;
+        }
+        
+        /* ===== UTILITY CLASSES ===== */
+        .text-center { text-align: center; }
+        .mb-sm { margin-bottom: var(--space-sm); }
+        .mb-md { margin-bottom: var(--space-md); }
+        .mb-lg { margin-bottom: var(--space-lg); }
+        .mt-sm { margin-top: var(--space-sm); }
+        .mt-md { margin-top: var(--space-md); }
+        .mt-lg { margin-top: var(--space-lg); }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">KC</div>
+                    <div class="logo-text">
+                        <div class="logo-main">SMART MONEY HUB</div>
+                        <div class="logo-tagline">mokey money online boost your income</div>
+                    </div>
+                </a>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav>
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="affiliate-marketing.html">Make Money</a></li>
+                        <li><a href="dropshipping-africa.html">Dropshipping</a></li>
+                    
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Back Button -->
+    <div class="container">
+        <a href="index.html" class="back-button">
+            <i class="fas fa-arrow-left"></i> Back to Home
+        </a>
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Get In Touch With Us</h1>
+            <p class="page-subtitle">Have questions about making money online or affordable fashion? We're here to help! Choose your preferred contact method below.</p>
+        </div>
+    </div>
+
+    <!-- Contact Grid -->
+     <center>
+    <div class="container">
+        <div class="contact-grid">
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <h2 style="color: var(--primary); margin-bottom: var(--space-xl);">Contact Information</h2>
+                
+                <div class="contact-methods">
+                    <!-- Email -->
+                    <div class="contact-method" onclick="copyToClipboard('kerynmo12345@gmail.com', 'email')">
+                        <div class="method-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="method-content">
+                            <h3>Email Us</h3>
+                            <p>For general inquiries, collaborations, or business proposals</p>
+                            <a href="mailto:kerynmo12345@gmail.com" class="method-link" id="emailLink">
+                               kerynmo12345@gmail.com
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <p style="font-size: 0.875rem; color: var(--text-light); margin-top: var(--space-xs);">
+                                <i class="far fa-clock"></i> Response time: 24-48 hours
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- WhatsApp -->
+                    <div class="contact-method" onclick="openWhatsApp()">
+                        <div class="method-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="method-content">
+                            <h3>WhatsApp </h3>
+                            <p>For quick questions, consultations, or customer support</p>
+                            <a href="#" class="method-link" id="whatsappLink">
+                                +255 672864013
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <p style="font-size: 0.875rem; color: var(--text-light); margin-top: var(--space-xs);">
+                                <i class="far fa-clock"></i> Response time: 24 hours 
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Phone -->
+                    <div class="contact-method" onclick="callPhone()">
+                        <div class="method-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="method-content">
+                            <h3>Phone Call</h3>
+                            <p>For urgent matters or scheduled consultations</p>
+                            <a href="tel:+255 758505172" class="method-link" id="phoneLink">
+                                +255 758505172
+                                <i class="fas fa-phone"></i>
+                            </a>
+                            <p style="font-size: 0.875rem; color: var(--text-light); margin-top: var(--space-xs);">
+                                <i class="far fa-clock"></i> Mon-Fri: 9AM-5PM EAT
+                            </p>
+                        </div>
+                    </div>
+        
+                
+                <!-- Response Time Card -->
+                <div class="response-card">
+                    <h3><i class="fas fa-bolt"></i> Quick Response Guarantee</h3>
+                    <p>We respond to all inquiries within 24 hours during business days. WhatsApp messages get the fastest response!</p>
+                </div>
+            </div>
+            
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+                <div class="form-header">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name <span>*</span></label>
+                            <input type="text" id="firstName" class="form-control" placeholder="Enter your first name" required>
+                            <div class="error-message" id="firstNameError">Please enter your first name</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" class="form-control" placeholder="Enter your last name">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address <span>*</span></label>
+                        <input type="email" id="email" class="form-control" placeholder="you@example.com" required>
+                        <div class="error-message" id="emailError">Please enter a valid email address</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number (WhatsApp)</label>
+                        <input type="tel" id="phone" class="form-control" >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="country">Country <span>*</span></label>
+                        <select id="country" class="form-control" required>
+                            <option value="">Select your country</option>
+                            <option value="kenya">Kenya</option>
+                            <option value="tanzania">Tanzania</option>
+                            <option value="uganda">Uganda</option>
+                            <option value="rwanda">Rwanda</option>
+                            <option value="other">Other African Country</option>
+                            <option value="non-african">Outside Africa</option>
+                        </select>
+                        <div class="error-message" id="countryError">Please select your country</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject <span>*</span></label>
+                        <select id="subject" class="form-control" required>
+                            <option value="">Select inquiry type</option>
+                            <option value="general">General Question</option>
+                            <option value="affiliate">Affiliate Marketing Help</option>
+                            <option value="dropshipping">Dropshipping Questions</option>
+                            <option value="fashion">Fashion & Style Advice</option>
+                            <option value="collaboration">Brand Collaboration</option>
+                            <option value="sponsorship">Sponsorship Inquiry</option>
+                            <option value="guest-post">Guest Post Submission</option>
+                            <option value="technical">Technical Issue</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <div class="error-message" id="subjectError">Please select a subject</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Your Message <span>*</span></label>
+                        <textarea id="message" class="form-control" placeholder="Please provide details about your inquiry..." required></textarea>
+                        <div class="error-message" id="messageError">Please enter your message</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="newsletter" checked>
+                            Subscribe to our newsletter for money-making tips and fashion updates
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="submit-button" id="submitButton">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                    
+                    <div class="success-message" id="successMessage">
+                        <i class="fas fa-check-circle"></i> Thank you! Your message has been sent. We'll respond within 24 hours.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    </center>
+
+    <!-- FAQ Section -->
+    <div class="container">
+        <div class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <!-- FAQ 1 -->
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <h3>How long does it take to get a response?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We respond to all inquiries within 24 hours on business days (Monday-Friday). WhatsApp messages typically get responses within 2-4 hours during business hours (9AM-5PM EAT).</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <h3>Do you offer one-on-one coaching?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We offer personalized coaching sessions for affiliate marketing and dropshipping. Sessions are 60 minutes via Zoom/Google Meet and cost KES 3,000 per session. Book through the contact form.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <h3>Can I submit a guest post to your blog?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We accept guest posts about making money online, entrepreneurship, and affordable fashion in Africa. Please use the contact form and select "Guest Post Submission" as the subject.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <h3>Do you work with brands for sponsorships?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we collaborate with brands that align with our values of empowering East African youth. Download our media kit for audience demographics and rates, then fill out the collaboration form.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Social Connect -->
+    <div class="container">
+        <div class="social-connect">
+            <h2>Connect With Us on Social Media</h2>
+            <p style="color: var(--text-light); margin-bottom: var(--space-lg); max-width: 600px; margin-left: auto; margin-right: auto;">
+                Follow us for daily tips, updates, and behind-the-scenes content about making money online and affordable fashion in East Africa.
+            </p>
+            
+            <div class="social-icons">
+                <a href="https://wa.me/255672864013" target="_blank" class="social-icon whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span class="social-tooltip">WhatsApp</span>
+                </a>
+                
+                <a href="https://instagram.com/kerynscorner" target="_blank" class="social-icon instagram">
+                    <i class="fab fa-instagram"></i>
+                    <span class="social-tooltip">Instagram</span>
+                </a>
+                
+                <a href="https://twitter.com/kerynscorner" target="_blank" class="social-icon twitter">
+                    <i class="fab fa-twitter"></i>
+                    <span class="social-tooltip">Twitter</span>
+                </a>
+                
+                <a href="https://youtube.com/@kerynscorner" target="_blank" class="social-icon youtube">
+                    <i class="fab fa-youtube"></i>
+                    <span class="social-tooltip">YouTube</span>
+                </a>
+                
+                <a href="https://tiktok.com/@kerynscorner" target="_blank" class="social-icon tiktok">
+                    <i class="fab fa-tiktok"></i>
+                    <span class="social-tooltip">TikTok</span>
+                </a>
+                
+                <a href="https://facebook.com/kerynscorner" target="_blank" class="social-icon facebook">
+                    <i class="fab fa-facebook-f"></i>
+                    <span class="social-tooltip">Facebook</span>
+                </a>
+            </div>
+            
+            <p style="margin-top: var(--space-lg); color: var(--text-light); font-size: 0.9rem;">
+                <i class="fas fa-users"></i> Join our community of 50,000+ East African youth!
+            </p>
+        </div>
+    </div>
+
+    <!-- Location Section -->
+    <div class="container">
+        <div class="location-section">
+            <h2>Our Location</h2>
+            
+            <div class="location-content">
+                <div class="location-info">
+                    <h3>Based in Dodoma, Serving East Africa</h3>
+                    <p style="margin-bottom: var(--space-md); color: var(--text-light);">
+                        While we're physically based IN Dodoma, Tanzania, our digital presence allows us to serve youth across East Africa and beyond.
+                    </p>
+                    
+                    <div class="location-details">
+                        <div class="location-detail">
+                            
+                            <i class="fas fa-map-marker-alt"></i>
+
+                            
+                            <div>
+                                <strong>Operating Address</strong>
+                                <p>Dodoma, Tanzania</p>
+                            </div>
+                        </div>
+                        
+                        <div class="location-detail">
+                            <i class="fas fa-globe-africa"></i>
+                            <div>
+                                <strong>Service Area</strong>
+                                <p>Kenya, Tanzania, Uganda, Rwanda, and online worldwide</p>
+                            </div>
+                        </div>
+                        
+                        <div class="location-detail">
+                            <i class="fas fa-language"></i>
+                            <div>
+                                <strong>Languages</strong>
+                                <p>English, Swahili (Basic)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="location-detail">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Time Zone</strong>
+                                <p>East Africa Time (EAT) - GMT+3</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-placeholder">
+                    <div style="text-align: center;">
+                        <i class="fas fa-map-marked-alt" style="font-size: 3rem; margin-bottom: var(--space-md); display: block;"></i>
+                        <p>Dodoma , Tanzania</p>
+                        <p style="font-size: 0.9rem; margin-top: var(--space-xs);">Digital business serving East Africa</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Business Hours -->
+    <div class="container">
+        <div class="business-hours">
+            <h2>Our Business Hours</h2>
+            
+            <div class="hours-grid" id="hoursGrid">
+                <!-- Hours will be populated by JavaScript -->
+            </div>
+            
+            <p style="text-align: center; margin-top: var(--space-lg); opacity: 0.9; font-size: 0.9rem;">
+                <i class="fas fa-info-circle"></i> Outside business hours? Use the contact form or WhatsApp - we'll respond when we're back online.
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>SMART MONEY HUB</h3>
+                    <p>Helping youth build online income.</p>
+                </div>
+                
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="affiliate-marketing.html">Affiliate Marketing</a></li>
+                        <li><a href="dropshipping-africa.html">Dropshipping Guide</a></li>
+                        <li><a href="budget-fashion.html">Budget Fashion</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Affiliate Disclosure</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3>Contact Info</h3>
+                    <p style="margin-bottom: var(--space-sm);">
+                        <i class="fas fa-envelope"></i> kerynmo12345@gmail.com
+                    </p>
+                    <p style="margin-bottom: var(--space-sm);">
+                        <i class="fab fa-whatsapp"></i> +255 758505172
+                    </p>
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i> Dodoma, Tanzania
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 SMART MONEY HUB. All rights reserved. | Empowering East African Youth Since 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // ===== MOBILE MENU TOGGLE =====
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // ===== FORM VALIDATION & SUBMISSION =====
+        const contactForm = document.getElementById('contactForm');
+        const submitButton = document.getElementById('submitButton');
+        const successMessage = document.getElementById('successMessage');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Reset previous errors
+            document.querySelectorAll('.form-group').forEach(group => {
+                group.classList.remove('error');
+            });
+            
+            // Validate form
+            let isValid = true;
+            
+            // First Name
+            const firstName = document.getElementById('firstName');
+            if (!firstName.value.trim()) {
+                document.getElementById('firstNameError').textContent = 'Please enter your first name';
+                firstName.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            // Email
+            const email = document.getElementById('email');
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!email.value.trim() || !emailRegex.test(email.value)) {
+                document.getElementById('emailError').textContent = 'Please enter a valid email address';
+                email.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            // Country
+            const country = document.getElementById('country');
+            if (!country.value) {
+                document.getElementById('countryError').textContent = 'Please select your country';
+                country.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            // Subject
+            const subject = document.getElementById('subject');
+            if (!subject.value) {
+                document.getElementById('subjectError').textContent = 'Please select a subject';
+                subject.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            // Message
+            const message = document.getElementById('message');
+            if (!message.value.trim()) {
+                document.getElementById('messageError').textContent = 'Please enter your message';
+                message.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            if (isValid) {
+                // Show loading state
+                submitButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+                submitButton.disabled = true;
+                
+                // Simulate API call (in production, this would be a real API call)
+                setTimeout(() => {
+                    // Show success message
+                    successMessage.style.display = 'block';
+                    contactForm.reset();
+                    
+                    // Reset button
+                    submitButton.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+                    submitButton.disabled = false;
+                    
+                    // Log submission (in production, send to your backend)
+                    const formData = {
+                        firstName: firstName.value,
+                        lastName: document.getElementById('lastName').value,
+                        email: email.value,
+                        phone: document.getElementById('phone').value,
+                        country: country.value,
+                        subject: subject.value,
+                        message: message.value,
+                        newsletter: document.getElementById('newsletter').checked,
+                        timestamp: new Date().toISOString()
+                    };
+                    
+                    console.log('Form submitted:', formData);
+                    
+                    // Scroll to success message
+                    successMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                    
+                    // Hide success message after 10 seconds
+                    setTimeout(() => {
+                        successMessage.style.display = 'none';
+                    }, 10000);
+                    
+                }, 1500); // Simulate network delay
+            }
+        });
+        
+        // Real-time validation
+        document.querySelectorAll('.form-control').forEach(input => {
+            input.addEventListener('input', function() {
+                this.parentElement.classList.remove('error');
+            });
+        });
+        
+        // ===== CONTACT METHODS INTERACTIVITY =====
+        function copyToClipboard(text, type) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert(`${type === 'email' ? 'Email' : 'Phone number'} copied to clipboard: ${text}`);
+            }).catch(err => {
+                console.error('Failed to copy: ', err);
+            });
+        }
+        
+        function openWhatsApp() {
+            const phone = '+255 672864013';
+            const message = 'Hello KERYN\'S CORNER! I found you through your website and would like to get in touch.';
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+        
+        function callPhone() {
+            const phone = '+255 758505172';
+            if (confirm(`Call ${phone}?`)) {
+                window.location.href = `tel:${phone}`;
+            }
+        }
+        
+        function scrollToForm() {
+            document.getElementById('contactForm').scrollIntoView({ 
+                behavior: 'smooth',
+                block: 'start'
+            });
+            document.getElementById('subject').value = 'collaboration';
+            document.getElementById('subject').focus();
+        }
+        
+        function downloadMediaKit() {
+            alert('Downloading media kit... In production, this would download a PDF file.');
+            console.log('Media kit download requested');
+        }
+        
+        // ===== FAQ TOGGLE =====
+        function toggleFAQ(item) {
+            // Close other FAQs
+            document.querySelectorAll('.faq-item').forEach(faq => {
+                if (faq !== item && faq.classList.contains('active')) {
+                    faq.classList.remove('active');
+                }
+            });
+            
+            // Toggle current FAQ
+            item.classList.toggle('active');
+        }
+        
+        // ===== BUSINESS HOURS =====
+        function generateBusinessHours() {
+            const hoursGrid = document.getElementById('hoursGrid');
+            const hours = [
+                { day: 'Monday', hours: '9:00 AM - 5:00 PM', open: true },
+                { day: 'Tuesday', hours: '9:00 AM - 5:00 PM', open: true },
+                { day: 'Wednesday', hours: '9:00 AM - 5:00 PM', open: true },
+                { day: 'Thursday', hours: '9:00 AM - 5:00 PM', open: true },
+                { day: 'Friday', hours: '9:00 AM - 5:00 PM', open: true },
+                { day: 'Saturday', hours: '10:00 AM - 2:00 PM', open: true },
+                { day: 'Sunday', hours: 'Closed', open: false }
+            ];
+            
+            const today = new Date().getDay(); // 0 = Sunday, 1 = Monday, etc.
+            
+            hoursGrid.innerHTML = hours.map((slot, index) => {
+                const isToday = index === (today === 0 ? 6 : today - 1); // Adjust for Sunday first
+                return `
+                    <div class="day-slot ${isToday ? 'today' : ''}">
+                        <h3>${slot.day} ${isToday ? '(Today)' : ''}</h3>
+                        <p>${slot.hours}</p>
+                        <p style="font-size: 0.8rem; opacity: 0.8;">
+                            ${slot.open ? '🟢 Open' : '🔴 Closed'}
+                        </p>
+                    </div>
+                `;
+            }).join('');
+        }
+        
+        // ===== PAGE LOAD ANIMATIONS =====
+        document.addEventListener('DOMContentLoaded', function() {
+            // Generate business hours
+            generateBusinessHours();
+            
+            // Add entrance animations
+            const animateElements = document.querySelectorAll('.contact-method, .faq-item, .social-icon');
+            animateElements.forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                
+                setTimeout(() => {
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, 100 * index);
+            });
+            
+            // Update current year in footer
+            document.querySelector('.footer-bottom p').innerHTML = 
+                document.querySelector('.footer-bottom p').innerHTML.replace('2024', new Date().getFullYear());
+            
+            // Console welcome message
+            console.log(
+                '%c📞 CONTACT PAGE LOADED 📞\n' +
+                '%cReady to connect with KERYN\'S CORNER!\n' +
+                'Business hours: Mon-Fri 9AM-5PM EAT\n' +
+                'WhatsApp: Fastest response\n' +
+                'Email: 24-48 hour response\n\n' +
+                'Need help? Use any contact method above.',
+                'color: #2E8B57; font-size: 16px; font-weight: bold;',
+                'color: #6B7280; font-size: 14px;'
+            );
+        });
+        
+        // ===== SOCIAL MEDIA TRACKING =====
+        document.querySelectorAll('.social-icon').forEach(icon => {
+            icon.addEventListener('click', function(e) {
+                const platform = this.classList[1]; // whatsapp, instagram, etc.
+                console.log(`Social media click: ${platform}`);
+                // In production, add Google Analytics tracking here
+            });
+        });
+    </script>
+</body>
+</html>

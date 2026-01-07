@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Money Hub | Make Money Online for East African Youth</title>
+    <meta name="description" content="Practical guides for East African youth to earn money online. Start making money today!">
+    
+    <!-- Essential Meta Tags for Africa -->
+    <meta name="keywords" content="make money online Kenya, student side hustles, affiliate marketing Africa, dropshipping East Africa, online income Uganda, digital skills Tanzania">
+    <meta name="author" content="Smart Money Hub Team">
+    <meta name="geo.region" content="KE; TZ; UG; RW">
+    <meta name="geo.placename" content="Nairobi, Dar es Salaam, Kampala, Kigali">
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Smart Money Hub | Online Income for East African Youth">
+    <meta property="og:description" content="Make money online with practical guides">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_KE">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/money-bag.png">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* ===== CSS VARIABLES ===== */
+        :root {
+            /* Brand Colors - Money Inspired */
+            --primary: #2E8B57;          /* Green for growth/money */
+            --primary-dark: #1E6B47;
+            --secondary: #FF6B35;        /* Orange for action */
+            --accent: #FFD166;           /* Gold for wealth */
+            --text-dark: #2D3436;
+            --text-light: #636E72;
+            --bg-light: #F9F9F9;
+            --bg-white: #FFFFFF;
+            --border: #DFE6E9;
+            
+            /* East African Flags Colors */
+            --ke-red: #BB0000;           /* Kenya Red */
+            --ke-green: #006600;         /* Kenya Green */
+            --ke-black: #000000;         /* Kenya Black */
+            --tz-yellow: #FFCC00;        /* Tanzania Yellow */
+            --tz-blue: #1E5AA8;          /* Tanzania Blue */
+            --ug-yellow: #FCDD09;        /* Uganda Yellow */
+            --ug-black: #000000;         /* Uganda Black */
+            
+            /* Spacing */
+            --space-xs: 0.5rem;
+            --space-sm: 1rem;
+            --space-md: 1.5rem;
+            --space-lg: 2rem;
+            --space-xl: 3rem;
+            
+            /* Typography */
+            --font-body: 'Poppins', sans-serif;
+            --font-heading: 'Montserrat', sans-serif;
+            
+            /* Transitions */
+            --transition: all 0.3s ease;
+            
+            /* Shadows */
+            --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 5px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* ===== RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-md);
+        }
+        
+        /* ===== TYPOGRAPHY ===== */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: var(--space-md);
+        }
+        
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+        }
+        
+        h2 {
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+        }
+        
+        h3 {
+            font-size: 1.25rem;
+        }
+        
+        p {
+            margin-bottom: var(--space-md);
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+        
+        /* ===== HEADER & NAVIGATION ===== */
+        .main-header {
+            background-color: var(--bg-white);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: var(--space-sm) 0;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        /* Logo */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo-main {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+        
+        .logo-tagline {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            margin-top: -4px;
+        }
+        
+        /* Navigation */
+        .nav-links {
+            display: flex;
+            gap: var(--space-lg);
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: var(--text-dark);
+            font-weight: 500;
+            padding: var(--space-xs) 0;
+            position: relative;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        /* Country Flags */
+        .country-flags {
+            display: flex;
+            gap: var(--space-xs);
+            margin-left: var(--space-md);
+        }
+        
+        .flag {
+            width: 24px;
+            height: 16px;
+            border-radius: 2px;
+            position: relative;
+        }
+        
+        .flag.ke {
+            background: linear-gradient(to bottom, var(--ke-black) 33%, var(--ke-red) 33% 66%, var(--ke-green) 66%);
+        }
+        
+        .flag.tz {
+            background: linear-gradient(45deg, var(--tz-blue) 45%, var(--tz-yellow) 45% 55%, var(--tz-blue) 55%);
+        }
+        
+        .flag.ug {
+            background: linear-gradient(to bottom, var(--ug-black) 33%, var(--ug-yellow) 33% 66%, var(--ug-black) 66%);
+        }
+        
+        /* Mobile Menu Button */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            cursor: pointer;
+        }
+        
+        /* ===== HERO SECTION ===== */
+        .hero {
+            padding: var(--space-xl) 0;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="white" opacity="0.1"/></svg>');
+            background-size: cover;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-xl);
+            align-items: center;
+        }
+        
+        .hero-text h1 {
+            color: white;
+            margin-bottom: var(--space-lg);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            margin-bottom: var(--space-lg);
+        }
+        
+        /* CTA Buttons */
+        .cta-buttons {
+            display: flex;
+            gap: var(--space-md);
+            flex-wrap: wrap;
+        }
+        
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-xs);
+            padding: 0.875rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-family: var(--font-body);
+        }
+        
+        .cta-button.primary {
+            background-color: var(--secondary);
+            color: white;
+        }
+        
+        .cta-button.primary:hover {
+            background-color: #e55a2b;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .cta-button.secondary {
+            background-color: transparent;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .cta-button.secondary:hover {
+            border-color: white;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Hero Stats */
+        .hero-stats {
+            display: flex;
+            gap: var(--space-xl);
+            margin-top: var(--space-xl);
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.875rem;
+            opacity: 0.8;
+        }
+        
+        /* Hero Image */
+        .hero-image {
+            position: relative;
+        }
+        
+        .image-placeholder {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
+            border-radius: 20px;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed rgba(255, 255, 255, 0.2);
+        }
+        
+        .placeholder-text {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .placeholder-text i {
+            font-size: 4rem;
+            margin-bottom: var(--space-md);
+            display: block;
+        }
+        
+        /* ===== FEATURED CATEGORIES ===== */
+        .categories-section {
+            padding: var(--space-xl) 0;
+            background-color: var(--bg-white);
+        }
+        
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: var(--space-xl);
+        }
+        
+        .section-title {
+            color: var(--text-dark);
+        }
+        
+        .view-all {
+            color: var(--primary);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+        }
+        
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .category-card {
+            background-color: var(--bg-light);
+            border-radius: 12px;
+            padding: var(--space-lg);
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary);
+        }
+        
+        .category-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--space-md);
+            color: var(--primary);
+        }
+        
+        .category-card h3 {
+            margin-bottom: var(--space-sm);
+        }
+        
+        .category-stats {
+            display: flex;
+            gap: var(--space-md);
+            margin-top: var(--space-md);
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+        
+        /* ===== FEATURED POSTS ===== */
+        .featured-section {
+            padding: var(--space-xl) 0;
+        }
+        
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .post-card {
+            background-color: var(--bg-white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .post-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .card-image {
+            width: 100%;
+            height: 200px;
+            background-color: #f0f0f0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, var(--primary) 0%, var(--secondary) 100%);
+            opacity: 0.1;
+        }
+        
+        .image-label {
+            position: absolute;
+            top: var(--space-sm);
+            left: var(--space-sm);
+            padding: 0.25rem 0.75rem;
+            background-color: var(--secondary);
+            color: white;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        
+        .card-content {
+            padding: var(--space-lg);
+        }
+        
+        .post-meta {
+            display: flex;
+            gap: var(--space-md);
+            font-size: 0.875rem;
+            color: var(--text-light);
+            margin-bottom: var(--space-sm);
+        }
+        
+        .post-meta i {
+            margin-right: 0.25rem;
+        }
+        
+        .read-more {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-xs);
+            color: var(--primary);
+            font-weight: 600;
+            margin-top: var(--space-md);
+        }
+        
+        /* ===== NEWSLETTER SECTION ===== */
+        .newsletter-section {
+            padding: var(--space-xl) 0;
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .newsletter-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .newsletter-form {
+            display: flex;
+            gap: var(--space-sm);
+            margin-top: var(--space-lg);
+        }
+        
+        .newsletter-input {
+            flex: 1;
+            padding: 0.875rem 1rem;
+            border: none;
+            border-radius: 50px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+        }
+        
+        .newsletter-button {
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            padding: 0.875rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+        
+        .newsletter-button:hover {
+            background-color: #e55a2b;
+            transform: translateY(-2px);
+        }
+        
+        /* ===== AFFILIATE HIGHLIGHTS ===== */
+        .affiliate-section {
+            padding: var(--space-xl) 0;
+            background-color: var(--bg-white);
+        }
+        
+        .affiliate-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .affiliate-card {
+            text-align: center;
+            padding: var(--space-lg);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            transition: var(--transition);
+        }
+        
+        .affiliate-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .affiliate-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: var(--space-md);
+        }
+        
+        .affiliate-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background-color: var(--accent);
+            color: var(--text-dark);
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: var(--space-sm);
+        }
+        
+        /* ===== FOOTER ===== */
+        .main-footer {
+            background-color: var(--text-dark);
+            color: white;
+            padding: var(--space-xl) 0 0;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-xl);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .footer-column h3 {
+            color: white;
+            margin-bottom: var(--space-lg);
+            font-size: 1.25rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: var(--space-sm);
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: var(--space-md);
+            margin-top: var(--space-md);
+        }
+        
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        
+        .social-links a:hover {
+            background-color: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding: var(--space-lg) 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.875rem;
+        }
+        
+        /* ===== MOBILE RESPONSIVENESS ===== */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: var(--bg-white);
+                flex-direction: column;
+                padding: var(--space-md);
+                box-shadow: var(--shadow);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .cta-buttons {
+                justify-content: center;
+            }
+            
+            .hero-stats {
+                justify-content: center;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+            
+            .header-content {
+                flex-wrap: wrap;
+            }
+            
+            .country-flags {
+                margin-left: auto;
+                margin-right: var(--space-md);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 var(--space-sm);
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: var(--space-md);
+            }
+            
+            .categories-grid,
+            .posts-grid,
+            .affiliate-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* ===== UTILITY CLASSES ===== */
+        .text-center { text-align: center; }
+        .mb-sm { margin-bottom: var(--space-sm); }
+        .mb-md { margin-bottom: var(--space-md); }
+        .mb-lg { margin-bottom: var(--space-lg); }
+        .mt-sm { margin-top: var(--space-sm); }
+        .mt-md { margin-top: var(--space-md); }
+        .mt-lg { margin-top: var(--space-lg); }
+        .hidden { display: none; }
+
+
+/* ===== AFFILIATE LINKS STYLES ===== */
+.affiliate-card {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.affiliate-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+.affiliate-card:hover::after {
+    transform: translateX(0);
+}
+
+.affiliate-cta {
+    margin-top: var(--space-md);
+    text-align: center;
+}
+
+.cta-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 8px 16px;
+    border-radius: 4px;
+    background: rgba(46, 139, 87, 0.1);
+    transition: all 0.3s ease;
+}
+
+.affiliate-card:hover .cta-link {
+    background: var(--primary);
+    color: white;
+}
+
+/* Freelance Platforms Links */
+.freelance-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: var(--space-md);
+}
+
+.platform-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-light);
+    font-size: 0.9rem;
+    padding: 6px 12px;
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.platform-link:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateX(5px);
+}
+
+/* Resources Grid */
+.resources-section {
+    background: var(--bg-light);
+    padding: var(--space-lg);
+    border-radius: 12px;
+    margin-top: var(--space-xl);
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-sm);
+}
+
+.resource-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: white;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid var(--border);
+}
+
+.resource-card:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.resource-card i {
+    font-size: 1.2rem;
+}
+
+/* Affiliate Disclosure */
+.affiliate-disclosure {
+    background: rgba(255, 214, 102, 0.1);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    padding: var(--space-md);
+    margin-top: var(--space-lg);
+    font-size: 0.9rem;
+}
+
+.disclosure-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: var(--space-sm);
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.disclosure-header i {
+    color: var(--secondary);
+}
+
+/* Money Calculator Widget */
+.money-calculator {
+    background: white;
+    border-radius: 12px;
+    padding: var(--space-lg);
+    margin-top: var(--space-xl);
+    box-shadow: var(--shadow);
+}
+
+.calculator-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: var(--space-lg);
+}
+
+.calculator-header i {
+    color: var(--primary);
+    font-size: 1.5rem;
+}
+
+.calculator-inputs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-md);
+    margin-bottom: var(--space-lg);
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+}
+
+.calculator-result {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white;
+    padding: var(--space-lg);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.result-amount {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <a href="#" class="logo">
+                    <div class="logo-icon">SMH</div>
+                    <div class="logo-text">
+                        <div class="logo-main">SMART MONEY HUB</div>
+                        <div class="logo-tagline">Online Income for East African Youth</div>
+                    </div>
+                </a>
+                
+                <!-- Country Flags -->
+           
+
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <!-- Navigation -->
+                <nav>
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html">Home</a></li> 
+                        <li><a href="#categories">Income Streams</a></li>
+                        <li><a href="#tools">Tools & Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Make Your First $100 Online This Month</h1>
+                    <p class="hero-subtitle">Practical guides youth to earn money online. No experience needed.</p>
+                    
+                    <div class="cta-buttons">
+                        <button class="cta-button primary" onclick="scrollToSection('categories')">
+                            <i class="fas fa-money-bill-wave"></i> Start Making Money
+                        </button>
+                        <button class="cta-button secondary" onclick="scrollToSection('tools')">
+                            <i class="fas fa-tools"></i> Explore Tools
+                        </button>
+                       
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">3,500+</span>
+                            <span class="stat-label">Youth Helped</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">$75K+</span>
+                            <span class="stat-label">Earned by Readers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Practical Advice</span>
+                        </div>
+                    </div>
+                </div>
+            
+                        <div class="placeholder-text">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Your Financial Journey Starts Here</h3>
+                           
+                        </div>
+                 
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Start Earning Today</h2>
+              
+            </div>
+            
+            <div class="categories-grid">
+                <!-- Category 1 -->
+                <a href="affiliate-marketing.html" class="category-card" style="display: block; text-decoration: none; color: inherit;">
+                    <div class="category-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Affiliate Marketing</h3>
+                    <p>Learn how to earn commissions by promoting products online. Start with zero investment.</p>
+                    <div class="category-stats">
+                        <span><i class="fas fa-clock"></i> 2-4 hours/week</span>
+                        <span><i class="fas fa-money-bill"></i> $50-500/month</span>
+                    </div>
+                </a>
+
+                <!-- Category 2 -->
+                <a href="dropshipping-africa.html" class="category-card" style="display: block; text-decoration: none; color: inherit;">
+                    <div class="category-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Dropshipping in Africa</h3>
+                    <p>Start an online store without inventory. Complete guide for East African markets.</p>
+                    <div class="category-stats">
+                        <span><i class="fas fa-clock"></i> 5-10 hours/week</span>
+                        <span><i class="fas fa-money-bill"></i> $100-1000/month</span>
+                    </div>
+                </a>
+                
+                <!-- Category 3 -->
+                <a href="freelancing.html" class="category-card" style="display: block; text-decoration: none; color: inherit;">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Freelancing Skills</h3>
+                    <p>Learn digital skills you can sell online. Writing, design, programming and more.</p>
+                    <div class="category-stats">
+                        <span><i class="fas fa-clock"></i> Flexible hours</span>
+                        <span><i class="fas fa-money-bill"></i> $100-2000/month</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Posts -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Most Popular Guides</h2>
+               
+            </div>
+            
+            <div class="posts-grid">
+                <!-- Post 1 -->
+                <article class="post-card" onclick="showPost('affiliate-basics')">
+                    <div class="card-image">
+                        <div class="image-label">AFFILIATE</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="post-meta">
+                            <span><i class="far fa-clock"></i> 8 min read</span>
+                            <span><i class="far fa-calendar"></i> Oct 15, 2024</span>
+                            <span><i class="fas fa-fire"></i> 2.5K reads</span>
+                        </div>
+                        <h3>Affiliate Marketing for Complete Beginners in East Africa</h3>
+                        <p>Step-by-step guide to start earning commissions with Jumia, Amazon, and local brands. No experience needed.</p>
+                        <a href="affiliate-guide.html" class="read-more">
+                            Read Full Guide <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <!-- Post 2 -->
+                <article class="post-card" onclick="showPost('side-hustles')">
+                    <div class="card-image">
+                        <div class="image-label">SIDE HUSTLES</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="post-meta">
+                            <span><i class="far fa-clock"></i> 10 min read</span>
+                            <span><i class="far fa-calendar"></i> Oct 5, 2024</span>
+                            <span><i class="fas fa-fire"></i> 3.2K reads</span>
+                        </div>
+                        <h3>10 Side Hustles That Pay Weekly in Kenya (With Proof)</h3>
+                        <p>Real income reports from students and young professionals. Start earning this weekend.</p>
+                        <a href="side-hustles.html" class="read-more">
+                            Explore Hustles <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <!-- Post 3 -->
+                <article class="post-card" onclick="showPost('digital-skills')">
+                    <div class="card-image">
+                        <div class="image-label">SKILLS</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="post-meta">
+                            <span><i class="far fa-clock"></i> 12 min read</span>
+                            <span><i class="far fa-calendar"></i> Oct 1, 2024</span>
+                            <span><i class="fas fa-fire"></i> 2.8K reads</span>
+                        </div>
+                        <h3>5 Digital Skills You Can Learn in 30 Days & Start Earning</h3>
+                        <p>Free and paid resources to learn high-income skills from your phone or laptop.</p>
+                        <a href="digital-skills.html" class="read-more">
+                            Learn Skills <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+
+
+ 
+
+<!-- Affiliate Highlights -->
+<section class="affiliate-section" id="tools">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Recommended Tools & Platforms</h2>
+        </div>
+        
+        <div class="affiliate-grid">
+            <!-- Affiliate 1 - Jumia -->
+            <a href="https://www.jumia.co.ke/affiliates/" target="_blank" rel="noopener noreferrer" 
+               class="affiliate-card" onclick="trackAffiliateClick('jumia')">
+                <div class="affiliate-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <div class="affiliate-badge">5-10% Commission</div>
+                <h3>Jumia Affiliate Program</h3>
+                <p>Earn commissions by promoting Africa's largest online marketplace. Perfect for beginners.</p>
+                <div class="affiliate-cta">
+                    <span class="cta-link">Join Now <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+            
+            <!-- Affiliate 2 - Shopify -->
+            <a href="https://www.shopify.com/africa?ref=keryn" target="_blank" rel="noopener noreferrer"
+               class="affiliate-card" onclick="trackAffiliateClick('shopify')">
+                <div class="affiliate-icon">
+                    <i class="fas fa-store"></i>
+                </div>
+                <div class="affiliate-badge">Free Trial Available</div>
+                <h3>Shopify for Africa</h3>
+                <p>Start your online store with M-Pesa integration. Step-by-step setup guide included.</p>
+                <div class="affiliate-cta">
+                    <span class="cta-link">Start Free Trial <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+            
+            <!-- Affiliate 3 - Freelance Platforms -->
+            <div class="affiliate-card" onclick="showFreelancePlatforms()">
+                <div class="affiliate-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="affiliate-badge">Beginner Friendly</div>
+                <h3>Freelance Platforms</h3>
+                <p>Top platforms to find clients for writing, design, programming and digital marketing.</p>
+                <div class="freelance-links">
+                    <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer" 
+                       onclick="trackAffiliateClick('upwork')" class="platform-link">
+                        <i class="fas fa-external-link-alt"></i> Upwork
+                    </a>
+                    <a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer"
+                       onclick="trackAffiliateClick('fiverr')" class="platform-link">
+                        <i class="fas fa-external-link-alt"></i> Fiverr
+                    </a>
+                    <a href="https://www.freelancer.com/" target="_blank" rel="noopener noreferrer"
+                       onclick="trackAffiliateClick('freelancer')" class="platform-link">
+                        <i class="fas fa-external-link-alt"></i> Freelancer
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Additional Resources Section -->
+        <div class="resources-section mt-lg">
+            <h3 class="text-center mb-md">More Money-Making Platforms</h3>
+            <div class="resources-grid">
+                <!-- Amazon Associates -->
+                <a href="https://affiliate-program.amazon.com/" target="_blank" rel="noopener noreferrer"
+                   class="resource-card" onclick="trackAffiliateClick('amazon')">
+                    <i class="fab fa-amazon"></i>
+                    <span>Amazon Associates</span>
+                </a>
+                
+                <!-- ClickBank -->
+                <a href="https://www.clickbank.com/" target="_blank" rel="noopener noreferrer"
+                   class="resource-card" onclick="trackAffiliateClick('clickbank')">
+                    <i class="fas fa-dollar-sign"></i>
+                    <span>ClickBank</span>
+                </a>
+                
+                <!-- ShareASale -->
+                <a href="https://www.shareasale.com/" target="_blank" rel="noopener noreferrer"
+                   class="resource-card" onclick="trackAffiliateClick('shareasale')">
+                    <i class="fas fa-share-alt"></i>
+                    <span>ShareASale</span>
+                </a>
+                
+                <!-- Etsy -->
+                <a href="https://www.etsy.com/sell?ref=afr" target="_blank" rel="noopener noreferrer"
+                   class="resource-card" onclick="trackAffiliateClick('etsy')">
+                    <i class="fab fa-etsy"></i>
+                    <span>Etsy Shop</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1 -->
+                <div class="footer-column">
+                    <h3>SMART MONEY HUB</h3>
+                    <p>Helping  African youth make money online through practical, actionable guides.</p>
+                    <div class="social-links">
+                        <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+              
+               
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 SMART MONEY HUB. All rights reserved. | Made with ❤️ for African Youth</p>
+                <p style="margin-top: var(--space-sm);">
+                    <span style="margin-right: var(--space-md);"><i class="fas fa-map-marker-alt"></i> Dodoma, Tanzania</span>
+                    <span><i class="fas fa-envelope"></i>kerynmo12345@gmail.com</span>
+                </p>
+            </div>
+        </div>
+
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // ===== MOBILE MENU TOGGLE =====
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // ===== SMOOTH SCROLLING =====
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth' });
+                navLinks.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        }
+        
+        // ===== NEWSLETTER SUBSCRIPTION =====
+        function showNewsletter() {
+            document.getElementById('newsletter').scrollIntoView({ behavior: 'smooth' });
+            document.querySelector('.newsletter-input').focus();
+        }
+        
+        function subscribeNewsletter(event) {
+            event.preventDefault();
+            const email = event.target.querySelector('input[type="email"]').value;
+            
+            // In real implementation, send to your email service
+           
+            
+            // Track conversion (Google Analytics would go here)
+            console.log(`New subscriber: ${email}`);
+        }
+        
+        // ===== CATEGORY/POST PREVIEWS =====
+        function showCategory(category) {
+            const categories = {
+                'affiliate': 'Loading Affiliate Marketing Content...',
+                'dropshipping': 'Loading Dropshipping Guide...',
+                'freelancing': 'Loading Freelancing Content...'
+            };
+            
+           
+        }
+        
+        function showPost(post) {
+            const posts = {
+                'affiliate-basics': 'Affiliate Marketing for Beginners Guide',
+                'side-hustles': 'Side Hustles That Pay Weekly',
+                'digital-skills': 'Digital Skills You Can Learn in 30 Days'
+            };
+            
+  
+        }
+        
+        function showAffiliate(affiliate) {
+            const affiliates = {
+                'jumia': 'Jumia Affiliate Program - Earn 5-10% commissions',
+                'shopify': 'Shopify - Start your online store',
+                'freelance-platforms': 'Freelance Platforms - Find clients online'
+            };
+            
+
+        }
+        
+        // ===== PAGE LOAD ANIMATIONS =====
+        document.addEventListener('DOMContentLoaded', () => {
+            // Add loading animation to cards
+            const cards = document.querySelectorAll('.category-card, .post-card, .affiliate-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                
+                setTimeout(() => {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, 100 * index);
+            });
+            
+            // Welcome message
+            console.log(
+                '%c💰 SMART MONEY HUB 💰\n' +
+                '%cWelcome to your East African money-making platform!\n' +
+                'This is a functional prototype focused on online income generation.\n\n' +
+                'Immediate actions:\n' +
+                '1. Replace placeholder content with your own\n' +
+                '2. Add your photos and branding\n' +
+                '3. Start creating your money-making content!\n\n' +
+                'All fashion content has been removed - site now focuses purely on making money online.',
+                'color: #2E8B57; font-size: 16px; font-weight: bold;',
+                'color: #636E72; font-size: 14px;'
+            );
+        });
+        
+        // ===== SIMPLE ANALYTICS =====
+        window.addEventListener('load', () => {
+            // Track page views (in real site, use Google Analytics)
+            console.log('Page loaded: Smart Money Hub Homepage');
+            
+            // Check mobile device
+            if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
+                console.log('Mobile user detected - UI optimized');
+            }
+        });
+
+        // Track page views
+        console.log(`Page viewed: ${document.title}`);
+        console.log(`Date: ${new Date().toLocaleDateString()}`);
+        console.log(`Location: ${navigator.language}`);
+
+        // Track affiliate clicks
+        document.querySelectorAll('a[href*="jumia"], a[href*="shopify"], a[href*="amazon"]').forEach(link => {
+            link.addEventListener('click', function() {
+                console.log(`Affiliate click: ${this.href}`);
+                // In future, add Google Analytics here
+            });
+        });
+
+
+// ===== AFFILIATE TRACKING =====
+function trackAffiliateClick(platform) {
+    const affiliateLinks = {
+        'jumia': 'Jumia Affiliate Program',
+        'shopify': 'Shopify Africa',
+        'upwork': 'Upwork',
+        'fiverr': 'Fiverr',
+        'freelancer': 'Freelancer.com',
+        'amazon': 'Amazon Associates',
+        'clickbank': 'ClickBank',
+        'shareasale': 'ShareASale',
+        'etsy': 'Etsy'
+    };
+    
+    // Track in console (in real site, use Google Analytics)
+    console.log(`Affiliate click tracked: ${affiliateLinks[platform] || platform}`);
+    console.log(`Timestamp: ${new Date().toLocaleString()}`);
+    
+    
+}
+
+function showFreelancePlatforms() {
+    const platforms = [
+        { name: 'Upwork', url: 'https://www.upwork.com/', desc: 'Global freelancing platform' },
+        { name: 'Fiverr', url: 'https://www.fiverr.com/', desc: 'Gig-based freelance marketplace' },
+        { name: 'Freelancer', url: 'https://www.freelancer.com/', desc: 'Competitive bidding platform' },
+        { name: 'Toptal', url: 'https://www.toptal.com/', desc: 'Top 3% talent network' },
+        { name: 'PeoplePerHour', url: 'https://www.peopleperhour.com/', desc: 'Hourly based projects' }
+    ];
+    
+    let message = "📋 Top Freelance Platforms for East Africans:\n\n";
+    platforms.forEach((platform, index) => {
+        message += `${index + 1}. ${platform.name} - ${platform.desc}\n`;
+    });
+    
+    message += "\n💡 TIP: Start with Fiverr for beginners, then move to Upwork for higher rates.";
+    
+    
+}
+
+// ===== MONEY CALCULATOR FUNCTION =====
+function calculateEarnings() {
+    const platform = document.getElementById('platformSelect')?.value || 'affiliate';
+    const hours = parseInt(document.getElementById('hoursInput')?.value) || 10;
+    const rate = parseInt(document.getElementById('rateInput')?.value) || 15;
+    
+    const platforms = {
+        'affiliate': { base: 50, multiplier: 2.5 },
+        'dropshipping': { base: 100, multiplier: 5 },
+        'freelancing': { base: 80, multiplier: 4 },
+        'youtube': { base: 30, multiplier: 1.5 },
+        'blogging': { base: 40, multiplier: 2 }
+    };
+    
+    const selected = platforms[platform] || platforms['affiliate'];
+    const earnings = selected.base + (hours * rate * selected.multiplier);
+    
+    document.getElementById('calculatedAmount').textContent = `$${earnings.toLocaleString()}`;
+    document.getElementById('platformName').textContent = platform.charAt(0).toUpperCase() + platform.slice(1);
+}
+
+
+    </script>
+</body>
+</html>

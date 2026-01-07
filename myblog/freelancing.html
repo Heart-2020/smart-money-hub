@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelancing Skills Guide | Smart Money Hub</title>
+    <meta name="description" content="Learn digital skills to start freelancing in East Africa. Complete guide to writing, design, programming and digital marketing freelancing.">
+    
+    <!-- Essential Meta Tags -->
+    <meta name="keywords" content="freelancing Kenya, digital skills Africa, online writing jobs, graphic design Africa, web development Kenya, digital marketing Tanzania, freelance platforms Uganda">
+    <meta name="author" content="Smart Money Hub Team">
+    <meta name="geo.region" content="KE; TZ; UG; RW">
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Freelancing Skills Guide | Smart Money Hub">
+    <meta property="og:description" content="Start freelancing in East Africa with these digital skills">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/money-bag.png">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* ===== CSS VARIABLES ===== */
+        :root {
+            /* Brand Colors */
+            --primary: #2E8B57;
+            --primary-dark: #1E6B47;
+            --secondary: #FF6B35;
+            --accent: #FFD166;
+            --text-dark: #2D3436;
+            --text-light: #636E72;
+            --bg-light: #F9F9F9;
+            --bg-white: #FFFFFF;
+            --border: #DFE6E9;
+            
+            /* Spacing */
+            --space-xs: 0.5rem;
+            --space-sm: 1rem;
+            --space-md: 1.5rem;
+            --space-lg: 2rem;
+            --space-xl: 3rem;
+            
+            /* Typography */
+            --font-body: 'Poppins', sans-serif;
+            --font-heading: 'Montserrat', sans-serif;
+            
+            /* Transitions */
+            --transition: all 0.3s ease;
+            
+            /* Shadows */
+            --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 5px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* ===== RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-md);
+        }
+        
+        /* ===== HEADER ===== */
+        .main-header {
+            background-color: var(--bg-white);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: var(--space-sm) 0;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo-main {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+        
+        .logo-tagline {
+            font-size: 0.75rem;
+            color: var(--text-light);
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-xs);
+            color: var(--primary);
+            font-weight: 500;
+            text-decoration: none;
+            margin-bottom: var(--space-lg);
+        }
+        
+        .back-button:hover {
+            color: var(--primary-dark);
+        }
+        
+        /* ===== HERO SECTION ===== */
+        .page-hero {
+            padding: var(--space-xl) 0;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .page-hero h1 {
+            font-size: clamp(1.8rem, 4vw, 3rem);
+            color: white;
+            margin-bottom: var(--space-md);
+        }
+        
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-xl);
+            margin-top: var(--space-xl);
+            flex-wrap: wrap;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.875rem;
+            opacity: 0.9;
+        }
+        
+        /* ===== CONTENT SECTIONS ===== */
+        .content-section {
+            padding: var(--space-xl) 0;
+            background-color: var(--bg-white);
+        }
+        
+        .section-title {
+            color: var(--primary);
+            margin-bottom: var(--space-lg);
+            position: relative;
+            padding-bottom: var(--space-sm);
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-lg);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .skill-card {
+            background-color: var(--bg-light);
+            border-radius: 12px;
+            padding: var(--space-lg);
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary);
+        }
+        
+        .skill-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--space-md);
+            color: var(--primary);
+        }
+        
+        .skill-level {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background-color: var(--accent);
+            color: var(--text-dark);
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .skill-details {
+            list-style: none;
+            margin-top: var(--space-md);
+        }
+        
+        .skill-details li {
+            margin-bottom: var(--space-xs);
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .skill-details li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+        
+        /* Platforms Section */
+        .platforms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .platform-card {
+            background-color: var(--bg-light);
+            border-radius: 12px;
+            padding: var(--space-lg);
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .platform-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+        
+        .platform-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--space-md);
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .platform-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-top: var(--space-sm);
+        }
+        
+        /* Success Stories */
+        .stories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .story-card {
+            background-color: var(--bg-light);
+            border-radius: 12px;
+            padding: var(--space-lg);
+            border-left: 4px solid var(--primary);
+        }
+        
+        .story-header {
+            display: flex;
+            align-items: center;
+            gap: var(--space-md);
+            margin-bottom: var(--space-md);
+        }
+        
+        .story-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        /* Learning Resources */
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .resource-card {
+            background-color: var(--bg-light);
+            border-radius: 12px;
+            padding: var(--space-lg);
+            text-align: center;
+        }
+        
+        .resource-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: var(--space-md);
+        }
+        
+        .resource-price {
+            color: var(--secondary);
+            font-weight: 600;
+            margin-top: var(--space-sm);
+        }
+        
+     
+        
+        /* ===== FOOTER ===== */
+        .main-footer {
+            background-color: var(--text-dark);
+            color: white;
+            padding: var(--space-xl) 0;
+        }
+        
+        .footer-content {
+            text-align: center;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-lg);
+            margin: var(--space-lg) 0;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 768px) {
+            .hero-stats {
+                gap: var(--space-lg);
+            }
+            
+            .skills-grid,
+            .platforms-grid,
+            .stories-grid,
+            .resources-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 var(--space-sm);
+            }
+            
+            .stat-number {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">SMH</div>
+                    <div class="logo-text">
+                        <div class="logo-main">SMART MONEY HUB</div>
+                        <div class="logo-tagline">Online Income for East African Youth</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+         
+    </header>
+<a href="index.html" class="back-button">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+            
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+           
+            <h1>Freelancing Skills Guide</h1>
+            <p class="hero-subtitle">Learn digital skills to earn $100-$2000/month working from anywhere in East Africa</p>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">3-6 Months</span>
+                    <span class="stat-label">To Become Skilled</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">$500-$5000</span>
+                    <span class="stat-label">Monthly Potential</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100% Remote</span>
+                    <span class="stat-label">Work from Anywhere</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Skills Section -->
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Top 5 High-Demand Freelance Skills</h2>
+            <p>These skills have the highest demand in East Africa and globally. Start with one that matches your interests.</p>
+            
+            <div class="skills-grid">
+                <!-- Skill 1: Writing & Content Creation -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <span class="skill-level">BEGINNER-FRIENDLY</span>
+                    <h3>Content Writing & Copywriting</h3>
+                    <p>Create blog posts, articles, social media content, and marketing copy for businesses.</p>
+                    
+                    <ul class="skill-details">
+                        <li>No degree required</li>
+                        <li>Start earning in 2-4 weeks</li>
+                        <li>Earn $10-$50 per article</li>
+                        <li>Local & international clients</li>
+                    </ul>
+                    
+                    <div style="margin-top: var(--space-md);">
+                        <strong>Start with:</strong> Blogging, social media posts
+                    </div>
+                </div>
+                
+                <!-- Skill 2: Graphic Design -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <span class="skill-level">VISUAL CREATIVE</span>
+                    <h3>Graphic Design</h3>
+                    <p>Design logos, social media graphics, flyers, and marketing materials using Canva or Adobe tools.</p>
+                    
+                    <ul class="skill-details">
+                        <li>High demand in East Africa</li>
+                        <li>Freelance rates: $20-$100 per project</li>
+                        <li>Learn with free tools (Canva)</li>
+                        <li>Portfolio-based work</li>
+                    </ul>
+                    
+                    <div style="margin-top: var(--space-md);">
+                        <strong>Start with:</strong> Social media graphics, simple logos
+                    </div>
+                </div>
+                
+                <!-- Skill 3: Web Development -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <span class="skill-level">TECHNICAL</span>
+                    <h3>Web Development</h3>
+                    <p>Build websites using WordPress, HTML/CSS, or JavaScript. High earning potential in East Africa.</p>
+                    
+                    <ul class="skill-details">
+                        <li>6-12 months to become proficient</li>
+                        <li>Earn $500-$5000 per project</li>
+                        <li>Local business demand is huge</li>
+                        <li>Many free learning resources</li>
+                    </ul>
+                    
+                    <div style="margin-top: var(--space-md);">
+                        <strong>Start with:</strong> WordPress websites, simple HTML/CSS
+                    </div>
+                </div>
+                
+                <!-- Skill 4: Digital Marketing -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <span class="skill-level">BUSINESS FOCUSED</span>
+                    <h3>Digital Marketing</h3>
+                    <p>Manage social media, run ads, and help businesses grow online. Perfect for creative minds.</p>
+                    
+                    <ul class="skill-details">
+                        <li>Social media management</li>
+                        <li>Facebook/Google Ads</li>
+                        <li>Email marketing campaigns</li>
+                        <li>Monthly retainers: $200-$2000</li>
+                    </ul>
+                    
+                    <div style="margin-top: var(--space-md);">
+                        <strong>Start with:</strong> Social media management for small businesses
+                    </div>
+                </div>
+                
+                <!-- Skill 5: Virtual Assistance -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <span class="skill-level">ENTRY LEVEL</span>
+                    <h3>Virtual Assistance</h3>
+                    <p>Provide administrative support, data entry, email management, and customer service remotely.</p>
+                    
+                    <ul class="skill-details">
+                        <li>No specific technical skills needed</li>
+                        <li>Earn $3-$10 per hour</li>
+                        <li>International clients available</li>
+                        <li>Flexible working hours</li>
+                    </ul>
+                    
+                    <div style="margin-top: var(--space-md);">
+                        <strong>Start with:</strong> Data entry, email management
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platforms Section -->
+    <section class="content-section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">Best Platforms to Find Clients</h2>
+            <p>Start with these platforms to find your first clients. We recommend starting with Upwork or Fiverr for beginners.</p>
+            
+            <div class="platforms-grid">
+                <!-- Platform 1 -->
+                <div class="platform-card">
+                    <div class="platform-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Upwork</h3>
+                    <p>Largest freelance marketplace. Great for long-term projects and higher paying clients.</p>
+                    <div class="platform-badge">Global Clients</div>
+                    <div style="margin-top: var(--space-sm);">
+                        <small>Competitive but high-paying</small>
+                    </div>
+                </div>
+                
+                <!-- Platform 2 -->
+                <div class="platform-card">
+                    <div class="platform-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Fiverr</h3>
+                    <p>Sell "gigs" starting at $5. Perfect for beginners to build a portfolio and reviews.</p>
+                    <div class="platform-badge">Beginner Friendly</div>
+                    <div style="margin-top: var(--space-sm);">
+                        <small>Start with small projects</small>
+                    </div>
+                </div>
+                
+                <!-- Platform 3 -->
+                <div class="platform-card">
+                    <div class="platform-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Local Networks</h3>
+                    <p>Facebook groups, WhatsApp communities, and local business referrals in East Africa.</p>
+                    <div class="platform-badge">East Africa Focus</div>
+                    <div style="margin-top: var(--space-sm);">
+                        <small>Build local reputation</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: var(--space-xl); background-color: var(--bg-white); padding: var(--space-lg); border-radius: 12px;">
+                <h3 style="color: var(--primary); margin-bottom: var(--space-md);">Pro Tip for Beginners</h3>
+                <p>Start with 2-3 small projects on Fiverr or local Facebook groups to build your portfolio. Once you have 5-star reviews, move to Upwork for higher-paying projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Success Stories from East Africa</h2>
+            <p>Real people who started with no experience and built successful freelance careers.</p>
+            
+            <div class="stories-grid">
+                <!-- Story 1 -->
+                <div class="story-card">
+                    <div class="story-header">
+                        <div class="story-avatar">AW</div>
+                        <div>
+                            <h4>Anna Wanjiru</h4>
+                            <small>Nairobi, Kenya</small>
+                        </div>
+                    </div>
+                    <p>"I started writing blog posts for local businesses while in university. Within 6 months, I was earning $500/month. Now I work with international clients and earn $2,000/month."</p>
+                    <div style="margin-top: var(--space-md); color: var(--primary); font-weight: 600;">
+                        Content Writer • 2 Years Experience
+                    </div>
+                </div>
+                
+                <!-- Story 2 -->
+                <div class="story-card">
+                    <div class="story-header">
+                        <div class="story-avatar">JM</div>
+                        <div>
+                            <h4>John Mwangi</h4>
+                            <small>Kampala, Uganda</small>
+                        </div>
+                    </div>
+                    <p>"I learned WordPress from YouTube tutorials. My first website project earned me $200. Now I build e-commerce sites for local businesses and earn $3,000-$5,000 per project."</p>
+                    <div style="margin-top: var(--space-md); color: var(--primary); font-weight: 600;">
+                        Web Developer • 3 Years Experience
+                    </div>
+                </div>
+                
+                <!-- Story 3 -->
+                <div class="story-card">
+                    <div class="story-header">
+                        <div class="story-avatar">ST</div>
+                        <div>
+                            <h4>Sarah Temba</h4>
+                            <small>Dar es Salaam, Tanzania</small>
+                        </div>
+                    </div>
+                    <p>"After losing my job, I started doing social media graphics on Fiverr. I now manage social media for 5 local restaurants and earn a steady $1,500/month."</p>
+                    <div style="margin-top: var(--space-md); color: var(--primary); font-weight: 600;">
+                        Graphic Designer • 18 Months Experience
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Resources -->
+    <section class="content-section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">Free & Affordable Learning Resources</h2>
+            <p>You don't need expensive courses. Start with these free and low-cost resources available in East Africa.</p>
+            
+            <div class="resources-grid">
+                <!-- Resource 1 -->
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3>YouTube Tutorials</h3>
+                    <p>Free step-by-step tutorials for every skill. Search for "beginner [skill] tutorial".</p>
+                    <div class="resource-price">FREE</div>
+                    <div style="margin-top: var(--space-sm);">
+                        <small>Recommended: FreeCodeCamp, Chris Hawkes</small>
+                    </div>
+                </div>
+                
+                <!-- Resource 2 -->
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Google Digital Skills</h3>
+                    <p>Free certificates in digital marketing, data analytics, and more. Recognized globally.</p>
+                    <div class="resource-price">FREE</div>
+                    <div style="margin-top: var(--space-sm);">
+                        <small>Official Google certificates</small>
+                    </div>
+                </div>
+                
+                <!-- Resource 3 -->
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>ALX Africa Programs</h3>
+                    <p>Free tech training programs specifically for African youth. Software engineering, data science.</p>
+                    <div class="resource-price">FREE</div>
+                    <div style="margin-top: var(--space-sm);">
+                        <small>6-12 month intensive programs</small>
+                    </div>
+                </div>
+                
+                <!-- Resource 4 -->
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Coursera/Udemy</h3>
+                    <p>Affordable courses (often under $20 during sales). Certificates to boost your profile.</p>
+                    <div class="resource-price">$10-$50</div>
+                    <div style="margin-top: var(--space-sm);">
+                        <small>Wait for sales - courses drop to $10</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: var(--space-xl); text-align: center;">
+                <h3 style="color: var(--primary);">Ready to Start?</h3>
+                <p>Pick one skill, spend 1-2 hours daily learning, and start applying for small projects within 30 days.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Action Steps -->
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Your 30-Day Action Plan</h2>
+            
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="background-color: var(--bg-light); padding: var(--space-lg); border-radius: 12px; margin-bottom: var(--space-md);">
+                    <h3 style="color: var(--primary); margin-bottom: var(--space-sm);">Week 1: Choose Your Skill</h3>
+                    <ul style="list-style-position: inside;">
+                        <li>Research the 5 skills above</li>
+                        <li>Pick one that matches your interests</li>
+                        <li>Watch 2-3 beginner YouTube tutorials</li>
+                        <li>Create a free learning schedule</li>
+                    </ul>
+                </div>
+                
+                <div style="background-color: var(--bg-light); padding: var(--space-lg); border-radius: 12px; margin-bottom: var(--space-md);">
+                    <h3 style="color: var(--primary); margin-bottom: var(--space-sm);">Week 2-3: Learn Basics</h3>
+                    <ul style="list-style-position: inside;">
+                        <li>Complete a free beginner course</li>
+                        <li>Practice daily (1-2 hours)</li>
+                        <li>Join relevant Facebook/WhatsApp groups</li>
+                        <li>Create simple practice projects</li>
+                    </ul>
+                </div>
+                
+                <div style="background-color: var(--bg-light); padding: var(--space-lg); border-radius: 12px; margin-bottom: var(--space-md);">
+                    <h3 style="color: var(--primary); margin-bottom: var(--space-sm);">Week 4: Get Your First Client</h3>
+                    <ul style="list-style-position: inside;">
+                        <li>Create a portfolio (even if small)</li>
+                        <li>Set up profiles on Fiverr/Upwork</li>
+                        <li>Apply for 3-5 small projects</li>
+                        <li>Offer discounted rate for first clients</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div style="margin-bottom: var(--space-lg);">
+                    <h3 style="color: white; margin-bottom: var(--space-sm);">SMART MONEY HUB</h3>
+                    <p style="color: rgba(255, 255, 255, 0.7);">Helping East African youth build online income streams</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="affiliate-marketing.html">Affiliate Marketing</a>
+                    <a href="dropshipping-africa.html">Dropshipping</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#privacy">Privacy Policy</a>
+                </div>
+                
+                <p style="color: rgba(255, 255, 255, 0.5); font-size: 0.875rem; margin-top: var(--space-lg);">
+                    © 2024 Smart Money Hub. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission
+        function downloadStarterKit(event) {
+            event.preventDefault();
+            const email = event.target.querySelector('input[type="email"]').value;
+            const skill = event.target.querySelector('select').value;
+            
+            alert(`Thank you! The Freelance Starter Kit for "${skill}" has been sent to ${email}. Check your inbox!`);
+            
+            // Reset form
+            event.target.reset();
+            
+            // Track download
+            console.log(`Freelance kit downloaded: ${email} - ${skill}`);
+        }
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId !== '#') {
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+        
+        // Page load tracking
+        window.addEventListener('load', () => {
+            console.log('Freelancing page loaded');
+            console.log('User location: ' + navigator.language);
+        });
+        
+        // Skill card interactions
+        document.querySelectorAll('.skill-card').forEach(card => {
+            card.addEventListener('click', function() {
+                const skillName = this.querySelector('h3').textContent;
+                console.log(`Skill card clicked: ${skillName}`);
+            });
+        });
+    </script>
+</body>
+</html>
